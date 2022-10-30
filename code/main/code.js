@@ -45,7 +45,7 @@ module.exports = {
         "style.zIndex": 1,
         "rotation.y": {
           "0": { value: 0, edited: true, curve: "easeInOutQuad" },
-          "500": { value: -1.54, edited: true, curve: "easeInOutQuad" },
+          "667": { value: -1.54, edited: true, curve: "easeInOutQuad" },
           "1317": { value: 3.06, edited: true }
         }
       },
