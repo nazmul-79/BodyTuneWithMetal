@@ -44,7 +44,7 @@ module.exports = {
         "translation.y": 160.67292011380323,
         "style.zIndex": 1,
         "rotation.y": {
-          "0": { value: 0, edited: true, curve: "easeInOutQuad" },
+          "0": { value: 0, edited: true },
           "667": { value: -1.54, edited: true, curve: "easeInOutQuad" },
           "1133": { value: 3.06, edited: true }
         }
