@@ -31,19 +31,23 @@ module.exports = {
         "sizeMode.z": 1
       },
       "haiku:Exclude-16317c61e26bcba0": {
-        "sizeMode.x": 1,
+        "sizeAbsolute.y": 318,
         fill: "none",
         "style.margin": "0",
         "style.padding": "0",
         "style.border": "0",
         "sizeAbsolute.x": 249,
+        "sizeMode.x": 1,
         "style.position": "absolute",
-        "sizeAbsolute.y": 318,
         "sizeMode.y": 1,
         "translation.x": 275,
         "translation.y": 200,
         "style.zIndex": 1,
-        opacity: 1
+        opacity: 1,
+        "rotation.x": {
+          "0": { value: 0, edited: true, curve: "easeInOutQuad" },
+          "983": { value: 2.76, edited: true }
+        }
       },
       "haiku:Path-cd595d4fb9f92512": {
         fillRule: "evenodd",
