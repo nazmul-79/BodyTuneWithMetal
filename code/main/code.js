@@ -46,7 +46,7 @@ module.exports = {
         opacity: 1,
         "rotation.x": {
           "0": { value: 0, edited: true, curve: "easeInOutQuad" },
-          "983": { value: 0.86, edited: true }
+          "983": { value: 0.96, edited: true }
         }
       },
       "haiku:Path-cd595d4fb9f92512": {
