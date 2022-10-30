@@ -42,7 +42,11 @@ module.exports = {
         "sizeMode.y": 1,
         "translation.x": 255.30463098228688,
         "translation.y": 160.67292011380323,
-        "style.zIndex": 1
+        "style.zIndex": 1,
+        "rotation.y": {
+          "0": { value: 0, edited: true, curve: "easeInOutQuad" },
+          "617": { value: 1.56, edited: true }
+        }
       },
       "haiku:Path-cd595d4fb9f92512": {
         fillRule: "evenodd",
