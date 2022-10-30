@@ -1,0 +1,85 @@
+Category TypeWriter:
+El Messiri Regular => AltRetro2Light
+
+//given => should be
+Category Comic:
+rm_playtime => RM-Playtime
+MISTV => MisterVampire
+comicz => ComicSansMS-BoldItalic
+ComicSansMS3 => ComicSansMS
+comici => ComicSansMS-Italic
+COMIC => ComicSansMS
+Childish Regular => Childish-Regular-YandiDesign
+Breaking The Comic => BreakingTheComicRegular
+
+Meme2
+Montserrat-Extra-Bold => Montserrat-ExtraBold
+brandon-grotesque-medium-italic => BrandonGrotesque-MediumItalic
+
+
+
+registered Name: Impact
+=Unicode-Impact
+
+registered Name: Shitake-Regular-YandiDesign
+=Shitake Regular
+
+registered Name: Myriad-Roman
+=Myriad Font
+
+registered Name: Montserrat-ExtraLight
+=Montserrat-Extra-Light
+
+registered Name: LunchBoxSlab-Light
+=Lunchbox_Slab_Light
+
+registered Name: ComicSansMS-Bold
+=design-graffiti-comics
+
+
+registered Name: BrandonGrotesque-Black
+=brandon-grotesque-black
+
+Meme1:
+registered Name: ZuumeSoft-SemiBold
+=Zuume Soft Semi Bold
+
+registered Name: ZuumeSoft-ExtraBoldItalic
+=Zuume Soft Extra Bold Italic
+
+registered Name: ZuumeSoft-ExtraLight
+=Zuume Soft Extra Light
+
+registered Name: ZuumeSoft-ExtraBold
+=Zuume Soft Extra Bold
+
+registered Name: Wordwalker-Italic
+=Wordwalker italic
+
+registered Name: RoserinaJaxolynRegular
+=RoserinaJaxolyn
+
+registered Name: Impact
+=Impacted
+
+registered Name: HelveticaRounded-Bold
+=helvetica-rounded-bold
+
+registered Name: GeoArialItalic
+=GEO_AI
+
+registered Name: ArialMTBlack
+=ARIBL
+
+registered Name: ArialNarrow
+=Arialn
+
+Basic:
+registered Name: ArialGEOItalic
+=G_ari_i
+
+registered Name: ComicSansMS
+=design_graffiti
+
+
+
