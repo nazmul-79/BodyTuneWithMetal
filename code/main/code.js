@@ -46,7 +46,7 @@ module.exports = {
         "rotation.y": {
           "0": { value: 0, edited: true, curve: "easeInOutQuad" },
           "750": { value: 1.46, edited: true, curve: "easeInOutQuad" },
-          "1333": { value: 2.76, edited: true }
+          "1333": { value: 2.86, edited: true }
         }
       },
       "haiku:Path-cd595d4fb9f92512": {
