@@ -45,7 +45,7 @@ module.exports = {
         "style.zIndex": 1,
         "rotation.y": {
           "0": { value: 0, edited: true, curve: "easeInOutQuad" },
-          "617": { value: 1.56, edited: true }
+          "617": { value: 2.76, edited: true }
         }
       },
       "haiku:Path-cd595d4fb9f92512": {
