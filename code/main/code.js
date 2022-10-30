@@ -29,56 +29,12 @@ module.exports = {
         "sizeMode.x": 1,
         "sizeMode.y": 1,
         "sizeMode.z": 1
-      },
-      "haiku:Exclude-16317c61e26bcba0": {
-        "sizeMode.x": 1,
-        fill: "none",
-        "style.margin": "0",
-        "style.padding": "0",
-        "style.border": "0",
-        "sizeAbsolute.x": 249,
-        "style.position": "absolute",
-        "sizeAbsolute.y": 318,
-        "sizeMode.y": 1,
-        "translation.x": 255.30463098228688,
-        "translation.y": 160.67292011380323,
-        "style.zIndex": 1,
-        "rotation.y": {
-          "0": { value: 0, edited: true, curve: "easeInOutQuad" },
-          "750": { value: 1.46, edited: true, curve: "easeInOutQuad" },
-          "1333": { value: 3.06, edited: true }
-        }
-      },
-      "haiku:Path-cd595d4fb9f92512": {
-        fillRule: "evenodd",
-        clipRule: "evenodd",
-        d: "M249 0H0V318H249V0ZM242 9.49254H7V308.507H242V9.49254Z",
-        fill: "#FF8A01"
       }
     }
   },
   template: {
     elementName: "div",
     attributes: { "haiku-id": "Main-03757d2ca1026e0a", "haiku-title": "Main" },
-    children: [
-      {
-        elementName: "svg",
-        attributes: {
-          version: "1.1",
-          xmlns: "http://www.w3.org/2000/svg",
-          "xmlns:xlink": "http://www.w3.org/1999/xlink",
-          "haiku-id": "Exclude-16317c61e26bcba0",
-          "haiku-title": "Exclude",
-          "haiku-source": "designs/Exclude.svg"
-        },
-        children: [
-          {
-            elementName: "path",
-            attributes: { "haiku-id": "Path-cd595d4fb9f92512" },
-            children: []
-          }
-        ]
-      }
-    ]
+    children: []
   }
 };
