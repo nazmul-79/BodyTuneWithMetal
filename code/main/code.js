@@ -49,7 +49,8 @@ module.exports = {
         fillRule: "evenodd",
         clipRule: "evenodd",
         d: "M249 0H0V318H249V0ZM242 9.49254H7V308.507H242V9.49254Z",
-        fill: "#FF8A01"
+        fill: "#FF8A01",
+        strokeDasharray: { "0": { value: 900, edited: true } }
       }
     }
   },
@@ -65,7 +66,7 @@ module.exports = {
           "xmlns:xlink": "http://www.w3.org/1999/xlink",
           "haiku-id": "Exclude-16317c61e26bcba0",
           "haiku-title": "Exclude",
-          "haiku-source": "designs/Exclude.svg"
+          "haiku-source": "designs/Exclude.svg#lock"
         },
         children: [
           {
