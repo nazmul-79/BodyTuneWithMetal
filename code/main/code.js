@@ -45,7 +45,7 @@ module.exports = {
         "style.zIndex": 1,
         opacity: {
           "0": { value: 0, edited: true, curve: "easeInOutQuad" },
-          "800": { value: 0.8, edited: true }
+          "800": { value: 1, edited: true }
         }
       },
       "haiku:Path-cd595d4fb9f92512": {
