@@ -43,11 +43,7 @@ module.exports = {
         "translation.x": 275,
         "translation.y": 200,
         "style.zIndex": 1,
-        opacity: {
-          "0": { value: 0, edited: true },
-          "300": { value: 0.3, edited: true, curve: "easeInOutQuad" },
-          "800": { value: 1, edited: true }
-        }
+        opacity: 0
       },
       "haiku:Path-cd595d4fb9f92512": {
         fillRule: "evenodd",
