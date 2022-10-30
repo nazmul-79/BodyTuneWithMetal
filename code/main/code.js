@@ -29,12 +29,51 @@ module.exports = {
         "sizeMode.x": 1,
         "sizeMode.y": 1,
         "sizeMode.z": 1
+      },
+      "haiku:Exclude-16317c61e26bcba0": {
+        "sizeMode.x": 1,
+        fill: "none",
+        "style.margin": "0",
+        "style.padding": "0",
+        "style.border": "0",
+        "sizeAbsolute.x": 249,
+        "style.position": "absolute",
+        "sizeAbsolute.y": 318,
+        "sizeMode.y": 1,
+        "translation.x": 102.67810704362418,
+        "translation.y": 173.781946709762,
+        "style.zIndex": 1
+      },
+      "haiku:Path-cd595d4fb9f92512": {
+        fillRule: "evenodd",
+        clipRule: "evenodd",
+        d: "M249 0H0V318H249V0ZM242 9.49254H7V308.507H242V9.49254Z",
+        fill: "#FF8A01"
       }
     }
   },
   template: {
     elementName: "div",
     attributes: { "haiku-id": "Main-03757d2ca1026e0a", "haiku-title": "Main" },
-    children: []
+    children: [
+      {
+        elementName: "svg",
+        attributes: {
+          version: "1.1",
+          xmlns: "http://www.w3.org/2000/svg",
+          "xmlns:xlink": "http://www.w3.org/1999/xlink",
+          "haiku-id": "Exclude-16317c61e26bcba0",
+          "haiku-title": "Exclude",
+          "haiku-source": "designs/Exclude.svg"
+        },
+        children: [
+          {
+            elementName: "path",
+            attributes: { "haiku-id": "Path-cd595d4fb9f92512" },
+            children: []
+          }
+        ]
+      }
+    ]
   }
 };
