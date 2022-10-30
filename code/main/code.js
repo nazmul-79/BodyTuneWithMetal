@@ -51,7 +51,7 @@ module.exports = {
         d: "M249 0H0V318H249V0ZM242 9.49254H7V308.507H242V9.49254Z",
         fill: "#FF8A01",
         strokeDasharray: { "0": { value: 1, edited: true } },
-        strokeDashoffset: { "0": { value: 1, edited: true } }
+        strokeDashoffset: { "0": { value: "", edited: true } }
       }
     }
   },
