@@ -44,7 +44,8 @@ module.exports = {
         "translation.y": 200,
         "style.zIndex": 1,
         opacity: {
-          "0": { value: 0, edited: true },
+          "0": { value: 0, edited: true, curve: "easeInOutQuad" },
+          "300": { value: 0.3, edited: true, curve: "easeInOutQuad" },
           "800": { value: 1, edited: true }
         }
       },
