@@ -97,10 +97,7 @@ module.exports = {
           "0": { value: 1, edited: true, curve: "easeInOutQuad" },
           "833": { value: 1, edited: true }
         },
-        "rotation.y": {
-          "0": { value: 0, edited: true, curve: "easeInOutQuad" },
-          "833": { value: 3.14, edited: true }
-        }
+        "rotation.y": 0
       },
       "haiku:Rect-5aaedf7daf3eba7f": {
         width: 121,
