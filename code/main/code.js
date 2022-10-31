@@ -72,7 +72,14 @@ module.exports = {
           "0": { edited: true, value: 479.28, curve: "easeInOutQuad" },
           "1000": { value: 429.28, edited: true }
         },
-        "translation.y": 499.99999999999994,
+        "translation.y": {
+          "0": {
+            edited: true,
+            value: 499.99999999999994,
+            curve: "easeInOutQuad"
+          },
+          "1000": { value: 450, edited: true }
+        },
         "style.zIndex": 2
       },
       "haiku:Path-952a0cf146a3c136": {
