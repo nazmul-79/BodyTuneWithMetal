@@ -46,7 +46,7 @@ module.exports = {
             value: 184.2024254917148,
             curve: "easeInOutQuad"
           },
-          "500": { value: 142.022 }
+          "500": { value: 141.62 }
         },
         "translation.y": {
           "0": {
@@ -54,16 +54,16 @@ module.exports = {
             value: 175.5727600879529,
             curve: "easeInOutQuad"
           },
-          "500": { value: 109.849 }
+          "500": { value: 109.223 }
         },
         "style.zIndex": 1,
         "scale.x": {
           "0": { value: 1, edited: true, curve: "easeInOutQuad" },
-          "500": { value: 0.51 }
+          "500": { value: 0.505 }
         },
         "scale.y": {
           "0": { value: 1, edited: true, curve: "easeInOutQuad" },
-          "500": { value: 0.51 }
+          "500": { value: 0.505 }
         }
       },
       "haiku:Path-634f6149fc90e698": {
