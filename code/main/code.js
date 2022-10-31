@@ -44,7 +44,7 @@ module.exports = {
           "0": { value: 531.72, edited: true, curve: "easeInOutQuad" },
           "1000": { value: 581.72, edited: true },
           "2500": { value: 581.72, edited: true, curve: "easeInOutQuad" },
-          "3500": { value: 531.72, curve: "easeInOutQuad", edited: true },
+          "3500": { value: 531.72, edited: true },
           "4000": { value: 531.72, curve: "easeInOutQuad", edited: true }
         },
         "translation.y": {
