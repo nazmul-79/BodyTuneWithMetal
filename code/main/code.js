@@ -47,7 +47,7 @@ module.exports = {
         "translation.y": {
           "0": { value: 236, edited: true },
           "1150": { value: 236, edited: true },
-          "1533": { value: 186, edited: true }
+          "1467": { value: 186, edited: true }
         },
         "style.zIndex": 1,
         "scale.x": 1,
