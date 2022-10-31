@@ -109,7 +109,7 @@ module.exports = {
         "style.zIndex": 3,
         "scale.x": {
           "0": { value: 0.54, edited: true, curve: "easeInOutQuad" },
-          "867": { value: 1, edited: true }
+          "867": { value: 1.2, edited: true }
         },
         "scale.y": 0.54,
         opacity: 1,
