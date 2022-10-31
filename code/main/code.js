@@ -99,7 +99,7 @@ module.exports = {
         },
         "rotation.y": {
           "0": { value: 0, edited: true, curve: "easeInOutQuad" },
-          "833": { value: 1.06, edited: true }
+          "833": { value: 1.36, edited: true }
         }
       },
       "haiku:Rect-5aaedf7daf3eba7f": {
