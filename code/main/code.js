@@ -84,8 +84,8 @@ module.exports = {
         "style.position": "absolute",
         "sizeAbsolute.y": 166,
         "sizeMode.y": 1,
-        "translation.x": 539.6339895076978,
-        "translation.y": 481.14879777338984,
+        "translation.x": 515.719970703125,
+        "translation.y": 500.00000000000006,
         "style.zIndex": 3
       },
       "haiku:Rect-5aaedf7daf3eba7f": {
