@@ -45,8 +45,8 @@ module.exports = {
           "833": { value: 407.714 }
         },
         "translation.y": {
-          "0": { value: 186.228, edited: true },
-          "833": { value: 186.228 }
+          "0": { value: 186.228, edited: true, curve: "easeInOutQuad" },
+          "833": { value: 302.4700073242188 }
         },
         "style.zIndex": 1,
         "scale.x": 0.533,
