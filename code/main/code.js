@@ -29,12 +29,58 @@ module.exports = {
         "sizeMode.x": 1,
         "sizeMode.y": 1,
         "sizeMode.z": 1
+      },
+      "haiku:Group-1-c86bcf9e4e8e9a24": {
+        "sizeMode.x": 1,
+        fill: "none",
+        "style.margin": "0",
+        "style.padding": "0",
+        "style.border": "0",
+        "sizeAbsolute.x": 172,
+        "style.position": "absolute",
+        "sizeAbsolute.y": 268,
+        "sizeMode.y": 1,
+        "translation.x": 184.2024254917148,
+        "translation.y": 175.5727600879529,
+        "style.zIndex": 1
+      },
+      "haiku:Path-634f6149fc90e698": {
+        d: "M172 268H0V224L172 224V268Z",
+        fill: "#DDDDDD"
+      },
+      "haiku:Path-f7e685b3c793812e": {
+        d: "M172 0L172 268H128L128 0L172 0Z",
+        fill: "#DDDDDD"
       }
     }
   },
   template: {
     elementName: "div",
     attributes: { "haiku-id": "Main-03757d2ca1026e0a", "haiku-title": "Main" },
-    children: []
+    children: [
+      {
+        elementName: "svg",
+        attributes: {
+          version: "1.1",
+          xmlns: "http://www.w3.org/2000/svg",
+          "xmlns:xlink": "http://www.w3.org/1999/xlink",
+          "haiku-id": "Group-1-c86bcf9e4e8e9a24",
+          "haiku-title": "Group 1",
+          "haiku-source": "designs/Group 1.svg"
+        },
+        children: [
+          {
+            elementName: "path",
+            attributes: { "haiku-id": "Path-634f6149fc90e698" },
+            children: []
+          },
+          {
+            elementName: "path",
+            attributes: { "haiku-id": "Path-f7e685b3c793812e" },
+            children: []
+          }
+        ]
+      }
+    ]
   }
 };
