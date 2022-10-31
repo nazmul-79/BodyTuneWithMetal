@@ -40,8 +40,8 @@ module.exports = {
         "sizeMode.x": 1,
         "style.position": "absolute",
         "sizeMode.y": 1,
-        "translation.x": 101.44800000000001,
-        "translation.y": 112.979,
+        "translation.x": 320.838,
+        "translation.y": 200,
         "style.zIndex": 1,
         "scale.x": 0.533,
         "scale.y": {
