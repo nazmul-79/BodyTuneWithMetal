@@ -142,7 +142,7 @@ module.exports = {
             value: 193.03912283860598,
             curve: "easeInOutQuad"
           },
-          "3200": { value: 220.0429992423474 }
+          "3200": { value: 220.94500729898803 }
         },
         "style.zIndex": 3,
         "scale.x": {
