@@ -52,7 +52,7 @@ module.exports = {
         },
         "style.zIndex": 1,
         "scale.x": 1,
-        "scale.y": 0.533
+        "scale.y": 1
       },
       "haiku:Path-634f6149fc90e698": {
         d: "M172 268H0V224L172 224V268Z",
