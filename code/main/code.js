@@ -73,7 +73,7 @@ module.exports = {
         "translation.x": {
           "0": { value: 479.28, edited: true, curve: "easeInOutQuad" },
           "1000": { value: 429.28, edited: true },
-          "2317": { value: 429.28, edited: true }
+          "2500": { value: 429.28, edited: true }
         },
         "translation.y": {
           "0": {
