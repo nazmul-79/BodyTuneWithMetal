@@ -67,11 +67,11 @@ module.exports = {
         "sizeMode.x": 1,
         "style.position": "absolute",
         "sizeMode.y": 1,
-        "translation.x": 210.89403613281252,
-        "translation.y": 298.408,
+        "translation.x": 213.30400036242867,
+        "translation.y": 302.16400056471446,
         "style.zIndex": 2,
-        "scale.x": 0.463,
-        "scale.y": 0.463
+        "scale.x": 0.491,
+        "scale.y": 0.491
       },
       "haiku:Path-952a0cf146a3c136": {
         d: "M0 0L172 0V44L0 44L0 0Z",
