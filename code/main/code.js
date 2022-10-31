@@ -102,7 +102,11 @@ module.exports = {
         "sizeMode.y": 1,
         "translation.x": 505.72,
         "translation.y": 500.00000000000006,
-        "style.zIndex": 3
+        "style.zIndex": 3,
+        "scale.x": {
+          "0": { value: 1, edited: true, curve: "easeInOutQuad" },
+          "1000": { value: 2, edited: true }
+        }
       },
       "haiku:Rect-5aaedf7daf3eba7f": {
         width: 121,
