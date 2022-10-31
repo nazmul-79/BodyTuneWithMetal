@@ -119,18 +119,40 @@ module.exports = {
         fill: "#DDDDDD"
       },
       "haiku:Rectangle-3-92f4a4d30e45da7d": {
-        "sizeMode.x": 1,
+        "sizeAbsolute.y": 166,
         fill: "none",
         "style.margin": "0",
         "style.padding": "0",
         "style.border": "0",
         "sizeAbsolute.x": 121,
+        "sizeMode.x": 1,
         "style.position": "absolute",
-        "sizeAbsolute.y": 166,
         "sizeMode.y": 1,
-        "translation.x": 108.67081348868554,
-        "translation.y": 193.03912283860598,
-        "style.zIndex": 3
+        "translation.x": {
+          "0": {
+            edited: true,
+            value: 108.67081348868554,
+            curve: "easeInOutQuad"
+          },
+          "3200": { value: 86.14699999999999 }
+        },
+        "translation.y": {
+          "0": {
+            edited: true,
+            value: 193.03912283860598,
+            curve: "easeInOutQuad"
+          },
+          "3200": { value: 162.139 }
+        },
+        "style.zIndex": 3,
+        "scale.x": {
+          "0": { value: 1, edited: true, curve: "easeInOutQuad" },
+          "3200": { value: 0.628 }
+        },
+        "scale.y": {
+          "0": { value: 1, edited: true, curve: "easeInOutQuad" },
+          "3200": { value: 0.628 }
+        }
       },
       "haiku:Rect-5aaedf7daf3eba7f": {
         width: 121,
