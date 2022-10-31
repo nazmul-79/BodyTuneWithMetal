@@ -82,7 +82,7 @@ module.exports = {
             curve: "easeInOutQuad"
           },
           "1000": { value: 450, edited: true },
-          "2283": { value: 450, edited: true }
+          "2500": { value: 450, edited: true }
         },
         "style.zIndex": 2
       },
