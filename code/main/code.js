@@ -90,7 +90,7 @@ module.exports = {
             value: 116.1616858292334,
             curve: "easeInOutQuad"
           },
-          "3200": { value: 317.84299999999996 }
+          "3200": { value: 274.99899999999997 }
         },
         "translation.y": {
           "0": {
@@ -98,7 +98,7 @@ module.exports = {
             value: 117.19404039055885,
             curve: "easeInOutQuad"
           },
-          "3200": { value: 200.00000000000003 }
+          "3200": { value: 220.54300378417972 }
         },
         "style.zIndex": 2,
         "scale.x": {
