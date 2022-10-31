@@ -93,10 +93,7 @@ module.exports = {
         "style.zIndex": 3,
         "scale.x": 0.54,
         "scale.y": 0.54,
-        opacity: {
-          "0": { value: 1, edited: true, curve: "easeInOutQuad" },
-          "833": { value: 1, edited: true }
-        },
+        opacity: 1,
         "rotation.y": 0
       },
       "haiku:Rect-5aaedf7daf3eba7f": {
