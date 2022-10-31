@@ -51,7 +51,7 @@ module.exports = {
           "1533": { value: 186, edited: true }
         },
         "style.zIndex": 1,
-        "scale.x": 0.533,
+        "scale.x": 1,
         "scale.y": 0.533
       },
       "haiku:Path-634f6149fc90e698": {
