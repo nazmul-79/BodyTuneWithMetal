@@ -113,10 +113,7 @@ module.exports = {
           "0": { value: 1.2, edited: true },
           "1383": { value: 1.2, edited: true }
         },
-        "scale.y": {
-          "0": { value: 1, edited: true },
-          "1383": { value: 1, edited: true }
-        },
+        "scale.y": 1,
         opacity: 1,
         "rotation.y": 0
       },
