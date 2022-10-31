@@ -77,6 +77,25 @@ module.exports = {
       "haiku:Path-87db710e5d458a44": {
         d: "M0 268L0 -5.72205e-06H44L44 268H0Z",
         fill: "#DDDDDD"
+      },
+      "haiku:Rectangle-3-92f4a4d30e45da7d": {
+        "sizeMode.x": 1,
+        fill: "none",
+        "style.margin": "0",
+        "style.padding": "0",
+        "style.border": "0",
+        "sizeAbsolute.x": 121,
+        "style.position": "absolute",
+        "sizeAbsolute.y": 166,
+        "sizeMode.y": 1,
+        "translation.x": 292.1142911567433,
+        "translation.y": 182.83365664397417,
+        "style.zIndex": 3
+      },
+      "haiku:Rect-5aaedf7daf3eba7f": {
+        width: 121,
+        height: 166,
+        fill: "#FFB800"
       }
     }
   },
@@ -84,6 +103,24 @@ module.exports = {
     elementName: "div",
     attributes: { "haiku-id": "Main-03757d2ca1026e0a", "haiku-title": "Main" },
     children: [
+      {
+        elementName: "svg",
+        attributes: {
+          version: "1.1",
+          xmlns: "http://www.w3.org/2000/svg",
+          "xmlns:xlink": "http://www.w3.org/1999/xlink",
+          "haiku-id": "Rectangle-3-92f4a4d30e45da7d",
+          "haiku-title": "Rectangle 3",
+          "haiku-source": "designs/Rectangle 3.svg"
+        },
+        children: [
+          {
+            elementName: "rect",
+            attributes: { "haiku-id": "Rect-5aaedf7daf3eba7f" },
+            children: []
+          }
+        ]
+      },
       {
         elementName: "svg",
         attributes: {
