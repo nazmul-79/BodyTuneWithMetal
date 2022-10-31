@@ -44,10 +44,7 @@ module.exports = {
         "translation.y": 186.228,
         "style.zIndex": 1,
         "scale.x": 0.533,
-        "scale.y": {
-          "0": { value: 0.533, edited: true, curve: "easeInOutQuad" },
-          "500": { value: 0.505 }
-        }
+        "scale.y": 0.533
       },
       "haiku:Path-634f6149fc90e698": {
         d: "M172 268H0V224L172 224V268Z",
