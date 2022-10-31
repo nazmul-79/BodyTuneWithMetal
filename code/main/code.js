@@ -92,7 +92,11 @@ module.exports = {
         "translation.y": 186.2279967994571,
         "style.zIndex": 3,
         "scale.x": 0.54,
-        "scale.y": 0.54
+        "scale.y": 0.54,
+        opacity: {
+          "0": { value: 1, edited: true, curve: "easeInOutQuad" },
+          "833": { value: 0, edited: true }
+        }
       },
       "haiku:Rect-5aaedf7daf3eba7f": {
         width: 121,
