@@ -91,19 +91,23 @@ module.exports = {
         fill: "#DDDDDD"
       },
       "haiku:Rectangle-3-92f4a4d30e45da7d": {
-        "sizeMode.x": 1,
+        "sizeAbsolute.y": 166,
         fill: "none",
         "style.margin": "0",
         "style.padding": "0",
         "style.border": "0",
         "sizeAbsolute.x": 121,
+        "sizeMode.x": 1,
         "style.position": "absolute",
-        "sizeAbsolute.y": 166,
         "sizeMode.y": 1,
         "translation.x": 505.72,
         "translation.y": 500.00000000000006,
         "style.zIndex": 3,
         "scale.x": {
+          "0": { value: 1, edited: true, curve: "easeInOutQuad" },
+          "1000": { value: 1.8, edited: true }
+        },
+        "scale.y": {
           "0": { value: 1, edited: true, curve: "easeInOutQuad" },
           "1000": { value: 1.8, edited: true }
         }
