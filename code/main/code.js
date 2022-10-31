@@ -24,7 +24,7 @@ module.exports = {
         "style.position": "relative",
         "style.overflowX": "hidden",
         "style.overflowY": "hidden",
-        "sizeAbsolute.x": 550,
+        "sizeAbsolute.x": 1000,
         "sizeAbsolute.y": 400,
         "sizeMode.x": 1,
         "sizeMode.y": 1,
