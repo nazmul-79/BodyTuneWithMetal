@@ -77,12 +77,12 @@ module.exports = {
         },
         "translation.y": {
           "0": {
-            edited: true,
             value: 499.99999999999994,
+            edited: true,
             curve: "easeInOutQuad"
           },
           "1000": { value: 450, edited: true },
-          "1500": { value: 450, edited: true }
+          "2283": { value: 450, edited: true }
         },
         "style.zIndex": 2
       },
