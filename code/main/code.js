@@ -115,7 +115,8 @@ module.exports = {
           "0": { value: 1, edited: true, curve: "easeInOutQuad" },
           "1000": { value: 1.8, edited: true },
           "2500": { value: 1.8, edited: true, curve: "easeInOutQuad" },
-          "3500": { value: 1, edited: true }
+          "3500": { value: 1, edited: true },
+          "4000": { value: 1, edited: true }
         },
         "scale.y": {
           "0": { value: 1, edited: true, curve: "easeInOutQuad" },
