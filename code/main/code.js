@@ -107,7 +107,10 @@ module.exports = {
         "translation.x": 283.38203611333967,
         "translation.y": 186.2279967994571,
         "style.zIndex": 3,
-        "scale.x": 0.54,
+        "scale.x": {
+          "0": { value: 0.54, edited: true, curve: "easeInOutQuad" },
+          "867": { value: 1, edited: true }
+        },
         "scale.y": 0.54,
         opacity: 1,
         "rotation.y": 0
