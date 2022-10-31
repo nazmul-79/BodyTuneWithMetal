@@ -42,7 +42,7 @@ module.exports = {
         "sizeMode.y": 1,
         "translation.x": {
           "0": { value: 297.05, edited: true, curve: "easeInOutQuad" },
-          "1317": { value: 347, edited: true },
+          "1150": { value: 347, edited: true },
           "1533": { value: 297, edited: true }
         },
         "translation.y": {
