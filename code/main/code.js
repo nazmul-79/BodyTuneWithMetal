@@ -41,11 +41,7 @@ module.exports = {
         "style.position": "absolute",
         "sizeMode.y": 1,
         "translation.x": {
-          "0": {
-            edited: true,
-            value: 184.2024254917148,
-            curve: "easeInOutQuad"
-          },
+          "0": { value: 184.2024254917148, edited: true },
           "500": { value: 141.62 }
         },
         "translation.y": {
