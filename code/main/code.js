@@ -50,7 +50,7 @@ module.exports = {
           "0": { value: 500, edited: true, curve: "easeInOutQuad" },
           "1000": { value: 550, edited: true },
           "2500": { value: 550, edited: true, curve: "easeInOutQuad" },
-          "3500": { value: 520, curve: "easeInOutQuad", edited: true }
+          "3500": { value: 500, curve: "easeInOutQuad", edited: true }
         },
         "style.zIndex": 1
       },
