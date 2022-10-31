@@ -76,7 +76,7 @@ module.exports = {
         "translation.y": 186.22799682617188,
         "style.zIndex": 2,
         "scale.x": 0.533,
-        "scale.y": 0.533
+        "scale.y": 1
       },
       "haiku:Path-952a0cf146a3c136": {
         d: "M0 0L172 0V44L0 44L0 0Z",
