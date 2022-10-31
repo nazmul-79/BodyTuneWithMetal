@@ -88,7 +88,8 @@ module.exports = {
           },
           "1000": { value: 450, edited: true },
           "2500": { value: 450, edited: true, curve: "easeInOutQuad" },
-          "3500": { value: 500, edited: true }
+          "3500": { value: 500, edited: true },
+          "4000": { value: 500, edited: true }
         },
         "style.zIndex": 2
       },
