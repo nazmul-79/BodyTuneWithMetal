@@ -1,18 +1,12 @@
 var Haiku = require("@haiku/core");
 module.exports = {
   metadata: {
-    uuid: "HAIKU_SHARE_UUID",
-    version: "0.0.0",
-    organization: "Haiku",
-    project: "Desktop",
-    branch: "master",
-    folder: "/Users/bcldevice8/Desktop",
-    username: "user@haiku.ai",
-    root: "HAIKU_CDN_PROJECT_ROOT",
-    core: "5.1.2",
     title: "Main",
+    uuid: "HAIKU_SHARE_UUID",
+    root: "HAIKU_CDN_PROJECT_ROOT",
     type: "haiku",
-    relpath: "code/main/code.js"
+    relpath: "code/main/code.js",
+    core: "5.1.2"
   },
   options: {},
   states: {},
@@ -31,13 +25,13 @@ module.exports = {
         "sizeMode.z": 1
       },
       "haiku:Group-1-c86bcf9e4e8e9a24": {
+        "style.position": "absolute",
         "sizeMode.x": 1,
-        fill: "none",
         "style.margin": "0",
         "style.padding": "0",
         "style.border": "0",
         "sizeAbsolute.x": 172,
-        "style.position": "absolute",
+        fill: "none",
         "sizeAbsolute.y": 268,
         "sizeMode.y": 1,
         "translation.x": {
@@ -65,13 +59,13 @@ module.exports = {
         fill: "#DDDDDD"
       },
       "haiku:Group-2-35842a241c89a60b": {
+        "style.position": "absolute",
         "sizeMode.x": 1,
-        fill: "none",
         "style.margin": "0",
         "style.padding": "0",
         "style.border": "0",
         "sizeAbsolute.x": 172,
-        "style.position": "absolute",
+        fill: "none",
         "sizeAbsolute.y": 268,
         "sizeMode.y": 1,
         "translation.x": {
@@ -103,14 +97,14 @@ module.exports = {
         fill: "#DDDDDD"
       },
       "haiku:Rectangle-3-92f4a4d30e45da7d": {
+        "style.position": "absolute",
         "sizeAbsolute.y": 166,
-        fill: "none",
         "style.margin": "0",
         "style.padding": "0",
         "style.border": "0",
         "sizeAbsolute.x": 121,
         "sizeMode.x": 1,
-        "style.position": "absolute",
+        fill: "none",
         "sizeMode.y": 1,
         "translation.x": 505.72,
         "translation.y": 500.00000000000006,
