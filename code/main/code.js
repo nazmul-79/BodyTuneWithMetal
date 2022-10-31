@@ -56,6 +56,28 @@ module.exports = {
       "haiku:Path-f7e685b3c793812e": {
         d: "M172 0L172 268H128L128 0L172 0Z",
         fill: "#DDDDDD"
+      },
+      "haiku:Group-2-35842a241c89a60b": {
+        "sizeMode.x": 1,
+        fill: "none",
+        "style.margin": "0",
+        "style.padding": "0",
+        "style.border": "0",
+        "sizeAbsolute.x": 172,
+        "style.position": "absolute",
+        "sizeAbsolute.y": 268,
+        "sizeMode.y": 1,
+        "translation.x": 116.60101036723194,
+        "translation.y": 149.28332087287626,
+        "style.zIndex": 2
+      },
+      "haiku:Path-952a0cf146a3c136": {
+        d: "M0 0L172 0V44L0 44L0 0Z",
+        fill: "#DDDDDD"
+      },
+      "haiku:Path-87db710e5d458a44": {
+        d: "M0 268L0 -5.72205e-06H44L44 268H0Z",
+        fill: "#DDDDDD"
       }
     }
   },
@@ -63,6 +85,29 @@ module.exports = {
     elementName: "div",
     attributes: { "haiku-id": "Main-03757d2ca1026e0a", "haiku-title": "Main" },
     children: [
+      {
+        elementName: "svg",
+        attributes: {
+          version: "1.1",
+          xmlns: "http://www.w3.org/2000/svg",
+          "xmlns:xlink": "http://www.w3.org/1999/xlink",
+          "haiku-id": "Group-2-35842a241c89a60b",
+          "haiku-title": "Group 2",
+          "haiku-source": "designs/Group 2.svg"
+        },
+        children: [
+          {
+            elementName: "path",
+            attributes: { "haiku-id": "Path-952a0cf146a3c136" },
+            children: []
+          },
+          {
+            elementName: "path",
+            attributes: { "haiku-id": "Path-87db710e5d458a44" },
+            children: []
+          }
+        ]
+      },
       {
         elementName: "svg",
         attributes: {
