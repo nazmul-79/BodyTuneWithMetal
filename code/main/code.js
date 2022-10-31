@@ -58,18 +58,20 @@ module.exports = {
         fill: "#DDDDDD"
       },
       "haiku:Group-2-35842a241c89a60b": {
-        "sizeMode.x": 1,
+        "sizeAbsolute.y": 268,
         fill: "none",
         "style.margin": "0",
         "style.padding": "0",
         "style.border": "0",
         "sizeAbsolute.x": 172,
+        "sizeMode.x": 1,
         "style.position": "absolute",
-        "sizeAbsolute.y": 268,
         "sizeMode.y": 1,
-        "translation.x": 116.60101036723194,
-        "translation.y": 149.28332087287626,
-        "style.zIndex": 2
+        "translation.x": 70.403,
+        "translation.y": 77.3,
+        "style.zIndex": 2,
+        "scale.x": 0.463,
+        "scale.y": 0.463
       },
       "haiku:Path-952a0cf146a3c136": {
         d: "M0 0L172 0V44L0 44L0 0Z",
