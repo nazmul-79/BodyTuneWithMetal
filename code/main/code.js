@@ -45,11 +45,7 @@ module.exports = {
           "500": { value: 141.62 }
         },
         "translation.y": {
-          "0": {
-            edited: true,
-            value: 175.5727600879529,
-            curve: "easeInOutQuad"
-          },
+          "0": { value: 175.5727600879529, edited: true },
           "500": { value: 109.223 }
         },
         "style.zIndex": 1,
