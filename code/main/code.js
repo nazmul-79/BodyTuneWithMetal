@@ -42,8 +42,7 @@ module.exports = {
         "sizeMode.y": 1,
         "translation.x": {
           "0": { value: 347, edited: true },
-          "1150": { value: 347, edited: true },
-          "1533": { value: 297, edited: true }
+          "1150": { value: 347, edited: true }
         },
         "translation.y": {
           "0": { value: 236, edited: true },
