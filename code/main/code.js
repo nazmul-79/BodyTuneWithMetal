@@ -106,7 +106,10 @@ module.exports = {
         "style.position": "absolute",
         "translation.x": 283.38203611333967,
         "translation.y": 186.2279967994571,
-        "style.zIndex": 3,
+        "style.zIndex": {
+          "0": { value: 3, edited: true },
+          "1383": { value: 3, edited: true }
+        },
         "scale.x": {
           "0": { value: 0.54, edited: true, curve: "easeInOutQuad" },
           "867": { value: 1.2, edited: true }
