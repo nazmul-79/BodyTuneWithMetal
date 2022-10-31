@@ -105,7 +105,7 @@ module.exports = {
         "style.zIndex": 3,
         "scale.x": {
           "0": { value: 1, edited: true, curve: "easeInOutQuad" },
-          "1000": { value: 2, edited: true }
+          "1000": { value: 1.8, edited: true }
         }
       },
       "haiku:Rect-5aaedf7daf3eba7f": {
