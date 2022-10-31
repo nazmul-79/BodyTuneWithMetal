@@ -42,7 +42,8 @@ module.exports = {
         "sizeMode.y": 1,
         "translation.x": {
           "0": { edited: true, value: 531.72, curve: "easeInOutQuad" },
-          "1000": { value: 581.72, curve: "easeInOutQuad", edited: true }
+          "1000": { value: 581.72, curve: "easeInOutQuad", edited: true },
+          "1500": { value: 581.72, curve: "easeInOutQuad", edited: true }
         },
         "translation.y": {
           "0": { edited: true, value: 500, curve: "easeInOutQuad" },
