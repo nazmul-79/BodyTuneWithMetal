@@ -30,30 +30,6 @@ module.exports = {
         "sizeMode.y": 1,
         "sizeMode.z": 1
       },
-      "haiku:Group-1-c86bcf9e4e8e9a24": {
-        "sizeAbsolute.y": 268,
-        fill: "none",
-        "style.margin": "0",
-        "style.padding": "0",
-        "style.border": "0",
-        "sizeAbsolute.x": 172,
-        "sizeMode.x": 1,
-        "style.position": "absolute",
-        "sizeMode.y": 1,
-        "translation.x": 347,
-        "translation.y": 236,
-        "style.zIndex": 1,
-        "scale.x": 1,
-        "scale.y": 1
-      },
-      "haiku:Path-634f6149fc90e698": {
-        d: "M172 268H0V224L172 224V268Z",
-        fill: "#DDDDDD"
-      },
-      "haiku:Path-f7e685b3c793812e": {
-        d: "M172 0L172 268H128L128 0L172 0Z",
-        fill: "#DDDDDD"
-      },
       "haiku:Rectangle-3-92f4a4d30e45da7d": {
         "sizeMode.y": 1,
         fill: "none",
@@ -97,29 +73,6 @@ module.exports = {
           {
             elementName: "rect",
             attributes: { "haiku-id": "Rect-5aaedf7daf3eba7f" },
-            children: []
-          }
-        ]
-      },
-      {
-        elementName: "svg",
-        attributes: {
-          version: "1.1",
-          xmlns: "http://www.w3.org/2000/svg",
-          "xmlns:xlink": "http://www.w3.org/1999/xlink",
-          "haiku-id": "Group-1-c86bcf9e4e8e9a24",
-          "haiku-title": "Group 1",
-          "haiku-source": "designs/Group 1.svg"
-        },
-        children: [
-          {
-            elementName: "path",
-            attributes: { "haiku-id": "Path-634f6149fc90e698" },
-            children: []
-          },
-          {
-            elementName: "path",
-            attributes: { "haiku-id": "Path-f7e685b3c793812e" },
             children: []
           }
         ]
