@@ -70,10 +70,7 @@ module.exports = {
         "sizeMode.x": 1,
         "style.position": "absolute",
         "sizeMode.y": 1,
-        "translation.x": {
-          "0": { value: 269.712, edited: true },
-          "33": { value: 237.04401904296876 }
-        },
+        "translation.x": 269.712,
         "translation.y": {
           "0": {
             edited: true,
