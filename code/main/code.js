@@ -118,7 +118,8 @@ module.exports = {
         "scale.y": {
           "0": { value: 0.54, edited: true, curve: "easeInOutQuad" },
           "867": { value: 1, edited: true },
-          "1383": { value: 1, edited: true }
+          "1383": { value: 1, edited: true, curve: "easeInOutQuad" },
+          "1567": { value: 0.5, edited: true }
         },
         opacity: 1,
         "rotation.y": 0
