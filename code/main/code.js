@@ -119,7 +119,7 @@ module.exports = {
         },
         "rotation.y": {
           "0": { value: 0, edited: true },
-          "1217": { value: 0, edited: true, curve: "easeInOutQuad" },
+          "1500": { value: 0, edited: true, curve: "easeInOutQuad" },
           "2000": { value: 3.14, edited: true }
         }
       },
