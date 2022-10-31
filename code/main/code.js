@@ -88,11 +88,11 @@ module.exports = {
         "sizeMode.x": 1,
         "style.position": "absolute",
         "sizeMode.y": 1,
-        "translation.x": 287.91903613281244,
-        "translation.y": 186.22799682617188,
+        "translation.x": 283.3569999805272,
+        "translation.y": 179.9689999732852,
         "style.zIndex": 3,
-        "scale.x": 0.615,
-        "scale.y": 0.615
+        "scale.x": 0.54,
+        "scale.y": 0.54
       },
       "haiku:Rect-5aaedf7daf3eba7f": {
         width: 121,
