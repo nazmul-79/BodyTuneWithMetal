@@ -40,8 +40,14 @@ module.exports = {
         "style.position": "absolute",
         "sizeAbsolute.y": 268,
         "sizeMode.y": 1,
-        "translation.x": 531.72,
-        "translation.y": 500,
+        "translation.x": {
+          "0": { edited: true, value: 531.72, curve: "easeInOutQuad" },
+          "1000": { value: 787.158 }
+        },
+        "translation.y": {
+          "0": { edited: true, value: 500, curve: "easeInOutQuad" },
+          "1000": { value: 773.122 }
+        },
         "style.zIndex": 1
       },
       "haiku:Path-634f6149fc90e698": {
