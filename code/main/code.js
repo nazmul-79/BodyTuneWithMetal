@@ -75,14 +75,14 @@ module.exports = {
         fill: "#DDDDDD"
       },
       "haiku:Group-2-35842a241c89a60b": {
-        "sizeMode.x": 1,
+        "sizeAbsolute.y": 268,
         fill: "none",
         "style.margin": "0",
         "style.padding": "0",
         "style.border": "0",
         "sizeAbsolute.x": 172,
+        "sizeMode.x": 1,
         "style.position": "absolute",
-        "sizeAbsolute.y": 268,
         "sizeMode.y": 1,
         "translation.x": {
           "0": {
@@ -90,7 +90,7 @@ module.exports = {
             value: 116.1616858292334,
             curve: "easeInOutQuad"
           },
-          "3200": { value: 202.108 }
+          "3200": { value: 159.441 }
         },
         "translation.y": {
           "0": {
@@ -98,9 +98,17 @@ module.exports = {
             value: 117.19404039055885,
             curve: "easeInOutQuad"
           },
-          "3200": { value: 182.037 }
+          "3200": { value: 115.55600000000001 }
         },
-        "style.zIndex": 2
+        "style.zIndex": 2,
+        "scale.x": {
+          "0": { value: 1, edited: true, curve: "easeInOutQuad" },
+          "3200": { value: 0.504 }
+        },
+        "scale.y": {
+          "0": { value: 1, edited: true, curve: "easeInOutQuad" },
+          "3200": { value: 0.504 }
+        }
       },
       "haiku:Path-952a0cf146a3c136": {
         d: "M0 0L172 0V44L0 44L0 0Z",
