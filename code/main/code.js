@@ -115,7 +115,7 @@ module.exports = {
         "scale.y": {
           "0": { value: 1, edited: true, curve: "easeInOutQuad" },
           "1000": { value: 1.6, edited: true },
-          "1500": { value: 1.6, edited: true }
+          "2000": { value: 1.6, edited: true }
         },
         "rotation.y": {
           "0": { value: 0, edited: true },
