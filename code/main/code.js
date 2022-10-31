@@ -79,15 +79,15 @@ module.exports = {
         fill: "#DDDDDD"
       },
       "haiku:Rectangle-3-92f4a4d30e45da7d": {
-        "sizeAbsolute.y": 166,
+        "sizeMode.y": 1,
         fill: "none",
         "style.margin": "0",
         "style.padding": "0",
         "style.border": "0",
         "sizeAbsolute.x": 121,
         "sizeMode.x": 1,
+        "sizeAbsolute.y": 166,
         "style.position": "absolute",
-        "sizeMode.y": 1,
         "translation.x": 283.38203611333967,
         "translation.y": 186.2279967994571,
         "style.zIndex": 3,
@@ -96,6 +96,10 @@ module.exports = {
         opacity: {
           "0": { value: 1, edited: true, curve: "easeInOutQuad" },
           "833": { value: 0, edited: true }
+        },
+        "rotation.y": {
+          "0": { value: 0, edited: true, curve: "easeInOutQuad" },
+          "833": { value: 0.86, edited: true }
         }
       },
       "haiku:Rect-5aaedf7daf3eba7f": {
