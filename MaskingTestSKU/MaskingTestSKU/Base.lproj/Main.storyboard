@@ -23,22 +23,32 @@
                                     <constraint firstAttribute="width" secondItem="5xe-eT-Ec6" secondAttribute="height" multiplier="1:1" id="7sY-fZ-KVL"/>
                                 </constraints>
                             </view>
-                            <slider opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" minValue="0.0" maxValue="10" translatesAutoresizingMaskIntoConstraints="NO" id="VNS-2l-WmE">
+                            <slider opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" minValue="0.0" maxValue="1" translatesAutoresizingMaskIntoConstraints="NO" id="VNS-2l-WmE" userLabel="insetSlider">
                                 <rect key="frame" x="41" y="672.66666666666663" width="311" height="31"/>
                                 <connections>
                                     <action selector="sliderValueChanged:" destination="BYZ-38-t0r" eventType="valueChanged" id="1YA-fl-3df"/>
+                                </connections>
+                            </slider>
+                            <slider opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" minValue="0.0" maxValue="3" translatesAutoresizingMaskIntoConstraints="NO" id="fy6-1p-Zt2" userLabel="borderSlider">
+                                <rect key="frame" x="41" y="732.66666666666663" width="311" height="31"/>
+                                <connections>
+                                    <action selector="borderSliderChanged:" destination="BYZ-38-t0r" eventType="valueChanged" id="tI9-GG-FVs"/>
                                 </connections>
                             </slider>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
+                            <constraint firstItem="fy6-1p-Zt2" firstAttribute="top" secondItem="VNS-2l-WmE" secondAttribute="bottom" constant="30" id="1wS-ZM-lO4"/>
+                            <constraint firstItem="fy6-1p-Zt2" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="94o-pu-Sen"/>
+                            <constraint firstItem="fy6-1p-Zt2" firstAttribute="height" secondItem="VNS-2l-WmE" secondAttribute="height" id="FdJ-Rs-QEl"/>
                             <constraint firstItem="5xe-eT-Ec6" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="HPd-dM-Ct4"/>
                             <constraint firstItem="VNS-2l-WmE" firstAttribute="top" secondItem="5xe-eT-Ec6" secondAttribute="bottom" constant="50" id="Lkr-fA-O3J"/>
                             <constraint firstItem="VNS-2l-WmE" firstAttribute="width" secondItem="5xe-eT-Ec6" secondAttribute="width" multiplier="0.78117" id="OWq-HW-A7k"/>
                             <constraint firstItem="VNS-2l-WmE" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="OmF-gX-pzP"/>
                             <constraint firstItem="5xe-eT-Ec6" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="mrm-ct-K4S"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="5xe-eT-Ec6" secondAttribute="trailing" id="p7d-R2-fgL"/>
+                            <constraint firstItem="fy6-1p-Zt2" firstAttribute="width" secondItem="VNS-2l-WmE" secondAttribute="width" id="vhY-PZ-6FQ"/>
                         </constraints>
                     </view>
                     <connections>
