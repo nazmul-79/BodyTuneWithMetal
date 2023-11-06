@@ -1,0 +1,546 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		33B45D092A93771300BCDA9E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33B45D082A93771300BCDA9E /* AppDelegate.swift */; };
+		33B45D0B2A93771300BCDA9E /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33B45D0A2A93771300BCDA9E /* SceneDelegate.swift */; };
+		33B45D0D2A93771300BCDA9E /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33B45D0C2A93771300BCDA9E /* ViewController.swift */; };
+		33B45D102A93771300BCDA9E /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 33B45D0E2A93771300BCDA9E /* Main.storyboard */; };
+		33B45D122A93771500BCDA9E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 33B45D112A93771500BCDA9E /* Assets.xcassets */; };
+		33B45D152A93771500BCDA9E /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 33B45D132A93771500BCDA9E /* LaunchScreen.storyboard */; };
+		33B45D1F2A93772C00BCDA9E /* TestViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 33B45D1E2A93772C00BCDA9E /* TestViewController.m */; };
+		33B45D482A9379CE00BCDA9E /* DLCPSingleAxisSlider.m in Sources */ = {isa = PBXBuildFile; fileRef = 33B45D232A9379CE00BCDA9E /* DLCPSingleAxisSlider.m */; };
+		33B45D492A9379CE00BCDA9E /* DLCPDoubleAxisSlider.m in Sources */ = {isa = PBXBuildFile; fileRef = 33B45D272A9379CE00BCDA9E /* DLCPDoubleAxisSlider.m */; };
+		33B45D4A2A9379CE00BCDA9E /* DLCPIndicatorLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = 33B45D292A9379CE00BCDA9E /* DLCPIndicatorLayer.m */; };
+		33B45D4B2A9379CE00BCDA9E /* DLCPCheckerBoard.m in Sources */ = {isa = PBXBuildFile; fileRef = 33B45D2B2A9379CE00BCDA9E /* DLCPCheckerBoard.m */; };
+		33B45D4C2A9379CE00BCDA9E /* DLCPBackgroundLayer.m in Sources */ = {isa = PBXBuildFile; fileRef = 33B45D2C2A9379CE00BCDA9E /* DLCPBackgroundLayer.m */; };
+		33B45D4D2A9379CE00BCDA9E /* UIControl+DLCP.m in Sources */ = {isa = PBXBuildFile; fileRef = 33B45D2E2A9379CE00BCDA9E /* UIControl+DLCP.m */; };
+		33B45D542A9379CE00BCDA9E /* DLCPGradientColorPickerController.m in Sources */ = {isa = PBXBuildFile; fileRef = 33B45D402A9379CE00BCDA9E /* DLCPGradientColorPickerController.m */; };
+		33B45D552A9379CE00BCDA9E /* DLCPWaterfallColorPickerController.m in Sources */ = {isa = PBXBuildFile; fileRef = 33B45D442A9379CE00BCDA9E /* DLCPWaterfallColorPickerController.m */; };
+		33B45D562A9379CE00BCDA9E /* DLCPColorPickerController.m in Sources */ = {isa = PBXBuildFile; fileRef = 33B45D472A9379CE00BCDA9E /* DLCPColorPickerController.m */; };
+		5C1E95A40C9DA08A38B2F5ED /* Pods_TestSwift.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 43AFAC8F944414F2186A356B /* Pods_TestSwift.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		33B45D052A93771300BCDA9E /* TestSwift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TestSwift.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		33B45D082A93771300BCDA9E /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		33B45D0A2A93771300BCDA9E /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		33B45D0C2A93771300BCDA9E /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		33B45D0F2A93771300BCDA9E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		33B45D112A93771500BCDA9E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		33B45D142A93771500BCDA9E /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		33B45D162A93771500BCDA9E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		33B45D1C2A93772C00BCDA9E /* TestSwift-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "TestSwift-Bridging-Header.h"; sourceTree = "<group>"; };
+		33B45D1D2A93772C00BCDA9E /* TestViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = TestViewController.h; sourceTree = "<group>"; };
+		33B45D1E2A93772C00BCDA9E /* TestViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = TestViewController.m; sourceTree = "<group>"; };
+		33B45D222A9379CE00BCDA9E /* DLCPDoubleAxisSlider.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DLCPDoubleAxisSlider.h; sourceTree = "<group>"; };
+		33B45D232A9379CE00BCDA9E /* DLCPSingleAxisSlider.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DLCPSingleAxisSlider.m; sourceTree = "<group>"; };
+		33B45D242A9379CE00BCDA9E /* DLCPDoubleAxisSlider+Protected.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "DLCPDoubleAxisSlider+Protected.h"; sourceTree = "<group>"; };
+		33B45D252A9379CE00BCDA9E /* DLCPSingleAxisSlider+Protected.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "DLCPSingleAxisSlider+Protected.h"; sourceTree = "<group>"; };
+		33B45D262A9379CE00BCDA9E /* DLCPSingleAxisSlider.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DLCPSingleAxisSlider.h; sourceTree = "<group>"; };
+		33B45D272A9379CE00BCDA9E /* DLCPDoubleAxisSlider.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DLCPDoubleAxisSlider.m; sourceTree = "<group>"; };
+		33B45D292A9379CE00BCDA9E /* DLCPIndicatorLayer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DLCPIndicatorLayer.m; sourceTree = "<group>"; };
+		33B45D2A2A9379CE00BCDA9E /* UIControl+DLCP.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "UIControl+DLCP.h"; sourceTree = "<group>"; };
+		33B45D2B2A9379CE00BCDA9E /* DLCPCheckerBoard.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DLCPCheckerBoard.m; sourceTree = "<group>"; };
+		33B45D2C2A9379CE00BCDA9E /* DLCPBackgroundLayer.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DLCPBackgroundLayer.m; sourceTree = "<group>"; };
+		33B45D2D2A9379CE00BCDA9E /* DLCPIndicatorLayer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DLCPIndicatorLayer.h; sourceTree = "<group>"; };
+		33B45D2E2A9379CE00BCDA9E /* UIControl+DLCP.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = "UIControl+DLCP.m"; sourceTree = "<group>"; };
+		33B45D2F2A9379CE00BCDA9E /* DLCPCheckerBoard.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DLCPCheckerBoard.h; sourceTree = "<group>"; };
+		33B45D302A9379CE00BCDA9E /* DLCPBackgroundLayer.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DLCPBackgroundLayer.h; sourceTree = "<group>"; };
+		33B45D3F2A9379CE00BCDA9E /* DLCPWaterfallColorPickerController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DLCPWaterfallColorPickerController.h; sourceTree = "<group>"; };
+		33B45D402A9379CE00BCDA9E /* DLCPGradientColorPickerController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DLCPGradientColorPickerController.m; sourceTree = "<group>"; };
+		33B45D412A9379CE00BCDA9E /* DLCPColorPickerController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DLCPColorPickerController.h; sourceTree = "<group>"; };
+		33B45D422A9379CE00BCDA9E /* DLCPWaterfallColorPickerController+Protected.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "DLCPWaterfallColorPickerController+Protected.h"; sourceTree = "<group>"; };
+		33B45D432A9379CE00BCDA9E /* DLCPGradientColorPickerController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DLCPGradientColorPickerController.h; sourceTree = "<group>"; };
+		33B45D442A9379CE00BCDA9E /* DLCPWaterfallColorPickerController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DLCPWaterfallColorPickerController.m; sourceTree = "<group>"; };
+		33B45D452A9379CE00BCDA9E /* DLCPColorPickerController+Protected.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "DLCPColorPickerController+Protected.h"; sourceTree = "<group>"; };
+		33B45D462A9379CE00BCDA9E /* DLCPGradientColorPickerController+Protected.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = "DLCPGradientColorPickerController+Protected.h"; sourceTree = "<group>"; };
+		33B45D472A9379CE00BCDA9E /* DLCPColorPickerController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DLCPColorPickerController.m; sourceTree = "<group>"; };
+		43AFAC8F944414F2186A356B /* Pods_TestSwift.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_TestSwift.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		66F788422EA7A60159560B66 /* Pods-TestSwift.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TestSwift.debug.xcconfig"; path = "Target Support Files/Pods-TestSwift/Pods-TestSwift.debug.xcconfig"; sourceTree = "<group>"; };
+		9F70D7F5BE40F2CC21A9732B /* Pods-TestSwift.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TestSwift.release.xcconfig"; path = "Target Support Files/Pods-TestSwift/Pods-TestSwift.release.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		33B45D022A93771300BCDA9E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5C1E95A40C9DA08A38B2F5ED /* Pods_TestSwift.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		240861A0E760DB7407C4745D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				43AFAC8F944414F2186A356B /* Pods_TestSwift.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		33B45CFC2A93771300BCDA9E = {
+			isa = PBXGroup;
+			children = (
+				33B45D072A93771300BCDA9E /* TestSwift */,
+				33B45D062A93771300BCDA9E /* Products */,
+				72010F751B775515E6713E24 /* Pods */,
+				240861A0E760DB7407C4745D /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		33B45D062A93771300BCDA9E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				33B45D052A93771300BCDA9E /* TestSwift.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		33B45D072A93771300BCDA9E /* TestSwift */ = {
+			isa = PBXGroup;
+			children = (
+				33B45D202A9379B600BCDA9E /* Picker */,
+				33B45D082A93771300BCDA9E /* AppDelegate.swift */,
+				33B45D0A2A93771300BCDA9E /* SceneDelegate.swift */,
+				33B45D0C2A93771300BCDA9E /* ViewController.swift */,
+				33B45D0E2A93771300BCDA9E /* Main.storyboard */,
+				33B45D112A93771500BCDA9E /* Assets.xcassets */,
+				33B45D132A93771500BCDA9E /* LaunchScreen.storyboard */,
+				33B45D162A93771500BCDA9E /* Info.plist */,
+				33B45D1D2A93772C00BCDA9E /* TestViewController.h */,
+				33B45D1E2A93772C00BCDA9E /* TestViewController.m */,
+				33B45D1C2A93772C00BCDA9E /* TestSwift-Bridging-Header.h */,
+			);
+			path = TestSwift;
+			sourceTree = "<group>";
+		};
+		33B45D202A9379B600BCDA9E /* Picker */ = {
+			isa = PBXGroup;
+			children = (
+				33B45D212A9379CE00BCDA9E /* Abstract */,
+				33B45D282A9379CE00BCDA9E /* Appearance */,
+				33B45D3E2A9379CE00BCDA9E /* Controllers */,
+			);
+			path = Picker;
+			sourceTree = "<group>";
+		};
+		33B45D212A9379CE00BCDA9E /* Abstract */ = {
+			isa = PBXGroup;
+			children = (
+				33B45D222A9379CE00BCDA9E /* DLCPDoubleAxisSlider.h */,
+				33B45D232A9379CE00BCDA9E /* DLCPSingleAxisSlider.m */,
+				33B45D242A9379CE00BCDA9E /* DLCPDoubleAxisSlider+Protected.h */,
+				33B45D252A9379CE00BCDA9E /* DLCPSingleAxisSlider+Protected.h */,
+				33B45D262A9379CE00BCDA9E /* DLCPSingleAxisSlider.h */,
+				33B45D272A9379CE00BCDA9E /* DLCPDoubleAxisSlider.m */,
+			);
+			path = Abstract;
+			sourceTree = "<group>";
+		};
+		33B45D282A9379CE00BCDA9E /* Appearance */ = {
+			isa = PBXGroup;
+			children = (
+				33B45D292A9379CE00BCDA9E /* DLCPIndicatorLayer.m */,
+				33B45D2A2A9379CE00BCDA9E /* UIControl+DLCP.h */,
+				33B45D2B2A9379CE00BCDA9E /* DLCPCheckerBoard.m */,
+				33B45D2C2A9379CE00BCDA9E /* DLCPBackgroundLayer.m */,
+				33B45D2D2A9379CE00BCDA9E /* DLCPIndicatorLayer.h */,
+				33B45D2E2A9379CE00BCDA9E /* UIControl+DLCP.m */,
+				33B45D2F2A9379CE00BCDA9E /* DLCPCheckerBoard.h */,
+				33B45D302A9379CE00BCDA9E /* DLCPBackgroundLayer.h */,
+			);
+			path = Appearance;
+			sourceTree = "<group>";
+		};
+		33B45D3E2A9379CE00BCDA9E /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				33B45D3F2A9379CE00BCDA9E /* DLCPWaterfallColorPickerController.h */,
+				33B45D402A9379CE00BCDA9E /* DLCPGradientColorPickerController.m */,
+				33B45D412A9379CE00BCDA9E /* DLCPColorPickerController.h */,
+				33B45D422A9379CE00BCDA9E /* DLCPWaterfallColorPickerController+Protected.h */,
+				33B45D432A9379CE00BCDA9E /* DLCPGradientColorPickerController.h */,
+				33B45D442A9379CE00BCDA9E /* DLCPWaterfallColorPickerController.m */,
+				33B45D452A9379CE00BCDA9E /* DLCPColorPickerController+Protected.h */,
+				33B45D462A9379CE00BCDA9E /* DLCPGradientColorPickerController+Protected.h */,
+				33B45D472A9379CE00BCDA9E /* DLCPColorPickerController.m */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		72010F751B775515E6713E24 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				66F788422EA7A60159560B66 /* Pods-TestSwift.debug.xcconfig */,
+				9F70D7F5BE40F2CC21A9732B /* Pods-TestSwift.release.xcconfig */,
+			);
+			name = Pods;
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		33B45D042A93771300BCDA9E /* TestSwift */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 33B45D192A93771500BCDA9E /* Build configuration list for PBXNativeTarget "TestSwift" */;
+			buildPhases = (
+				6147BAA5FA02829F1B0E61C3 /* [CP] Check Pods Manifest.lock */,
+				33B45D012A93771300BCDA9E /* Sources */,
+				33B45D022A93771300BCDA9E /* Frameworks */,
+				33B45D032A93771300BCDA9E /* Resources */,
+				5151C667F7B18BC8F282A986 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TestSwift;
+			productName = TestSwift;
+			productReference = 33B45D052A93771300BCDA9E /* TestSwift.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		33B45CFD2A93771300BCDA9E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1420;
+				LastUpgradeCheck = 1420;
+				TargetAttributes = {
+					33B45D042A93771300BCDA9E = {
+						CreatedOnToolsVersion = 14.2;
+						LastSwiftMigration = 1420;
+					};
+				};
+			};
+			buildConfigurationList = 33B45D002A93771300BCDA9E /* Build configuration list for PBXProject "TestSwift" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 33B45CFC2A93771300BCDA9E;
+			productRefGroup = 33B45D062A93771300BCDA9E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				33B45D042A93771300BCDA9E /* TestSwift */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		33B45D032A93771300BCDA9E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				33B45D152A93771500BCDA9E /* LaunchScreen.storyboard in Resources */,
+				33B45D122A93771500BCDA9E /* Assets.xcassets in Resources */,
+				33B45D102A93771300BCDA9E /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		5151C667F7B18BC8F282A986 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-TestSwift/Pods-TestSwift-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-TestSwift/Pods-TestSwift-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-TestSwift/Pods-TestSwift-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		6147BAA5FA02829F1B0E61C3 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-TestSwift-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		33B45D012A93771300BCDA9E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				33B45D4A2A9379CE00BCDA9E /* DLCPIndicatorLayer.m in Sources */,
+				33B45D4C2A9379CE00BCDA9E /* DLCPBackgroundLayer.m in Sources */,
+				33B45D0D2A93771300BCDA9E /* ViewController.swift in Sources */,
+				33B45D092A93771300BCDA9E /* AppDelegate.swift in Sources */,
+				33B45D542A9379CE00BCDA9E /* DLCPGradientColorPickerController.m in Sources */,
+				33B45D1F2A93772C00BCDA9E /* TestViewController.m in Sources */,
+				33B45D0B2A93771300BCDA9E /* SceneDelegate.swift in Sources */,
+				33B45D4B2A9379CE00BCDA9E /* DLCPCheckerBoard.m in Sources */,
+				33B45D562A9379CE00BCDA9E /* DLCPColorPickerController.m in Sources */,
+				33B45D482A9379CE00BCDA9E /* DLCPSingleAxisSlider.m in Sources */,
+				33B45D4D2A9379CE00BCDA9E /* UIControl+DLCP.m in Sources */,
+				33B45D552A9379CE00BCDA9E /* DLCPWaterfallColorPickerController.m in Sources */,
+				33B45D492A9379CE00BCDA9E /* DLCPDoubleAxisSlider.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		33B45D0E2A93771300BCDA9E /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				33B45D0F2A93771300BCDA9E /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		33B45D132A93771500BCDA9E /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				33B45D142A93771500BCDA9E /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		33B45D172A93771500BCDA9E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		33B45D182A93771500BCDA9E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		33B45D1A2A93771500BCDA9E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 66F788422EA7A60159560B66 /* Pods-TestSwift.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = U8DK4S4CV4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TestSwift/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.baraincraftltd.TestSwift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "TestSwift/TestSwift-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		33B45D1B2A93771500BCDA9E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9F70D7F5BE40F2CC21A9732B /* Pods-TestSwift.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = U8DK4S4CV4;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TestSwift/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.baraincraftltd.TestSwift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OBJC_BRIDGING_HEADER = "TestSwift/TestSwift-Bridging-Header.h";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		33B45D002A93771300BCDA9E /* Build configuration list for PBXProject "TestSwift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				33B45D172A93771500BCDA9E /* Debug */,
+				33B45D182A93771500BCDA9E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		33B45D192A93771500BCDA9E /* Build configuration list for PBXNativeTarget "TestSwift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				33B45D1A2A93771500BCDA9E /* Debug */,
+				33B45D1B2A93771500BCDA9E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 33B45CFD2A93771300BCDA9E /* Project object */;
+}

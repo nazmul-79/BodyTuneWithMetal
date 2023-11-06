@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		3327B9B22AB71368001509B0 /* bg1.svg in Resources */ = {isa = PBXBuildFile; fileRef = 3327B9B12AB71368001509B0 /* bg1.svg */; };
 		332ED10C2A25EDBA00896974 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 332ED10B2A25EDBA00896974 /* AppDelegate.swift */; };
 		332ED10E2A25EDBA00896974 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 332ED10D2A25EDBA00896974 /* SceneDelegate.swift */; };
 		332ED1102A25EDBA00896974 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 332ED10F2A25EDBA00896974 /* ViewController.swift */; };
@@ -16,15 +17,46 @@
 		332ED1212A25EE4C00896974 /* PocketSVG in Frameworks */ = {isa = PBXBuildFile; productRef = 332ED1202A25EE4C00896974 /* PocketSVG */; };
 		332ED12C2A25F08600896974 /* image1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 332ED12B2A25F08600896974 /* image1.jpg */; };
 		332ED12E2A25F0D000896974 /* image3.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 332ED12D2A25F0D000896974 /* image3.jpg */; };
-		332ED1302A25F0D400896974 /* image2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 332ED12F2A25F0D400896974 /* image2.jpg */; };
 		332ED1322A25F4B200896974 /* image4.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 332ED1312A25F4B200896974 /* image4.jpg */; };
 		33AEBE312A2724BA002F7CFF /* nmask3.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE2D2A2724BA002F7CFF /* nmask3.svg */; };
 		33AEBE322A2724BA002F7CFF /* nmask2.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE2E2A2724BA002F7CFF /* nmask2.svg */; };
 		33AEBE332A2724BA002F7CFF /* nmask4.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE2F2A2724BA002F7CFF /* nmask4.svg */; };
 		33AEBE342A2724BA002F7CFF /* nmask1.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE302A2724BA002F7CFF /* nmask1.svg */; };
+		33AEBE362A276511002F7CFF /* image2.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE352A276511002F7CFF /* image2.jpg */; };
+		33AEBE3A2A28733E002F7CFF /* UIBezierPath+Ext.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33AEBE392A28733E002F7CFF /* UIBezierPath+Ext.swift */; };
+		33AEBE3C2A2C675B002F7CFF /* LayoutModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33AEBE3B2A2C675B002F7CFF /* LayoutModel.swift */; };
+		33AEBE3F2A2C6A90002F7CFF /* config1.plist in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE3E2A2C6A90002F7CFF /* config1.plist */; };
+		33AEBE422A2C85FF002F7CFF /* r1_mask1.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE402A2C85FF002F7CFF /* r1_mask1.svg */; };
+		33AEBE432A2C8600002F7CFF /* r1_mask2.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE412A2C85FF002F7CFF /* r1_mask2.svg */; };
+		33AEBE452A2C8657002F7CFF /* config2.plist in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE442A2C8657002F7CFF /* config2.plist */; };
+		33AEBE472A2C9F22002F7CFF /* config3.plist in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE462A2C9F22002F7CFF /* config3.plist */; };
+		33AEBE522A2CB69C002F7CFF /* c1_mask1.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE502A2CB69C002F7CFF /* c1_mask1.svg */; };
+		33AEBE532A2CB69C002F7CFF /* c1_mask2.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE512A2CB69C002F7CFF /* c1_mask2.svg */; };
+		33AEBE552A2CB6C7002F7CFF /* config4.plist in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE542A2CB6C7002F7CFF /* config4.plist */; };
+		33AEBE5F2A2CC85E002F7CFF /* config5.plist in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE5E2A2CC85E002F7CFF /* config5.plist */; };
+		33AEBE642A2CCCF2002F7CFF /* s1_mask3.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE602A2CCCF2002F7CFF /* s1_mask3.svg */; };
+		33AEBE652A2CCCF2002F7CFF /* s1_mask4.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE612A2CCCF2002F7CFF /* s1_mask4.svg */; };
+		33AEBE662A2CCCF2002F7CFF /* s1_mask1.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE622A2CCCF2002F7CFF /* s1_mask1.svg */; };
+		33AEBE672A2CCCF2002F7CFF /* s1_mask2.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE632A2CCCF2002F7CFF /* s1_mask2.svg */; };
+		33AEBE6B2A2DC41B002F7CFF /* c2_mask1.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE682A2DC41B002F7CFF /* c2_mask1.svg */; };
+		33AEBE6C2A2DC41B002F7CFF /* c2_mask3.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE692A2DC41B002F7CFF /* c2_mask3.svg */; };
+		33AEBE6D2A2DC41B002F7CFF /* c2_mask2.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE6A2A2DC41B002F7CFF /* c2_mask2.svg */; };
+		33AEBE6F2A2DC466002F7CFF /* config6.plist in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE6E2A2DC466002F7CFF /* config6.plist */; };
+		33AEBE742A2DE050002F7CFF /* rr1_mask4.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE702A2DE050002F7CFF /* rr1_mask4.svg */; };
+		33AEBE752A2DE050002F7CFF /* rr1_mask3.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE712A2DE050002F7CFF /* rr1_mask3.svg */; };
+		33AEBE762A2DE050002F7CFF /* rr1_mask2.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE722A2DE050002F7CFF /* rr1_mask2.svg */; };
+		33AEBE772A2DE050002F7CFF /* rr1_mask1.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE732A2DE050002F7CFF /* rr1_mask1.svg */; };
+		33AEBE792A2DE0AF002F7CFF /* config74x.plist in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE782A2DE0AF002F7CFF /* config74x.plist */; };
+		33AEBE7E2A2DEED0002F7CFF /* r2_mask1.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE7A2A2DEED0002F7CFF /* r2_mask1.svg */; };
+		33AEBE7F2A2DEED0002F7CFF /* r2_mask3.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE7B2A2DEED0002F7CFF /* r2_mask3.svg */; };
+		33AEBE802A2DEED0002F7CFF /* r2_mask4.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE7C2A2DEED0002F7CFF /* r2_mask4.svg */; };
+		33AEBE812A2DEED0002F7CFF /* r2_mask2.svg in Resources */ = {isa = PBXBuildFile; fileRef = 33AEBE7D2A2DEED0002F7CFF /* r2_mask2.svg */; };
+		33AEBEF82A3EE37E002F7CFF /* TestViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33AEBEF72A3EE37E002F7CFF /* TestViewController.swift */; };
+		33AEBEFA2A3F02FF002F7CFF /* MyQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33AEBEF92A3F02FF002F7CFF /* MyQueue.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		3327B9B12AB71368001509B0 /* bg1.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = bg1.svg; sourceTree = "<group>"; };
 		332ED1082A25EDBA00896974 /* MaskingTestSKU.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MaskingTestSKU.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		332ED10B2A25EDBA00896974 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		332ED10D2A25EDBA00896974 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -35,12 +67,42 @@
 		332ED1192A25EDBC00896974 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		332ED12B2A25F08600896974 /* image1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = image1.jpg; sourceTree = "<group>"; };
 		332ED12D2A25F0D000896974 /* image3.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = image3.jpg; sourceTree = "<group>"; };
-		332ED12F2A25F0D400896974 /* image2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = image2.jpg; sourceTree = "<group>"; };
 		332ED1312A25F4B200896974 /* image4.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = image4.jpg; sourceTree = "<group>"; };
 		33AEBE2D2A2724BA002F7CFF /* nmask3.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = nmask3.svg; sourceTree = "<group>"; };
 		33AEBE2E2A2724BA002F7CFF /* nmask2.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = nmask2.svg; sourceTree = "<group>"; };
 		33AEBE2F2A2724BA002F7CFF /* nmask4.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = nmask4.svg; sourceTree = "<group>"; };
 		33AEBE302A2724BA002F7CFF /* nmask1.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = nmask1.svg; sourceTree = "<group>"; };
+		33AEBE352A276511002F7CFF /* image2.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = image2.jpg; sourceTree = "<group>"; };
+		33AEBE392A28733E002F7CFF /* UIBezierPath+Ext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIBezierPath+Ext.swift"; sourceTree = "<group>"; };
+		33AEBE3B2A2C675B002F7CFF /* LayoutModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayoutModel.swift; sourceTree = "<group>"; };
+		33AEBE3E2A2C6A90002F7CFF /* config1.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = config1.plist; sourceTree = "<group>"; };
+		33AEBE402A2C85FF002F7CFF /* r1_mask1.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = r1_mask1.svg; sourceTree = "<group>"; };
+		33AEBE412A2C85FF002F7CFF /* r1_mask2.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = r1_mask2.svg; sourceTree = "<group>"; };
+		33AEBE442A2C8657002F7CFF /* config2.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = config2.plist; sourceTree = "<group>"; };
+		33AEBE462A2C9F22002F7CFF /* config3.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = config3.plist; sourceTree = "<group>"; };
+		33AEBE502A2CB69C002F7CFF /* c1_mask1.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = c1_mask1.svg; sourceTree = "<group>"; };
+		33AEBE512A2CB69C002F7CFF /* c1_mask2.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = c1_mask2.svg; sourceTree = "<group>"; };
+		33AEBE542A2CB6C7002F7CFF /* config4.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = config4.plist; sourceTree = "<group>"; };
+		33AEBE5E2A2CC85E002F7CFF /* config5.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = config5.plist; sourceTree = "<group>"; };
+		33AEBE602A2CCCF2002F7CFF /* s1_mask3.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = s1_mask3.svg; sourceTree = "<group>"; };
+		33AEBE612A2CCCF2002F7CFF /* s1_mask4.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = s1_mask4.svg; sourceTree = "<group>"; };
+		33AEBE622A2CCCF2002F7CFF /* s1_mask1.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = s1_mask1.svg; sourceTree = "<group>"; };
+		33AEBE632A2CCCF2002F7CFF /* s1_mask2.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = s1_mask2.svg; sourceTree = "<group>"; };
+		33AEBE682A2DC41B002F7CFF /* c2_mask1.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = c2_mask1.svg; sourceTree = "<group>"; };
+		33AEBE692A2DC41B002F7CFF /* c2_mask3.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = c2_mask3.svg; sourceTree = "<group>"; };
+		33AEBE6A2A2DC41B002F7CFF /* c2_mask2.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = c2_mask2.svg; sourceTree = "<group>"; };
+		33AEBE6E2A2DC466002F7CFF /* config6.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = config6.plist; sourceTree = "<group>"; };
+		33AEBE702A2DE050002F7CFF /* rr1_mask4.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = rr1_mask4.svg; sourceTree = "<group>"; };
+		33AEBE712A2DE050002F7CFF /* rr1_mask3.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = rr1_mask3.svg; sourceTree = "<group>"; };
+		33AEBE722A2DE050002F7CFF /* rr1_mask2.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = rr1_mask2.svg; sourceTree = "<group>"; };
+		33AEBE732A2DE050002F7CFF /* rr1_mask1.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = rr1_mask1.svg; sourceTree = "<group>"; };
+		33AEBE782A2DE0AF002F7CFF /* config74x.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = config74x.plist; sourceTree = "<group>"; };
+		33AEBE7A2A2DEED0002F7CFF /* r2_mask1.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = r2_mask1.svg; sourceTree = "<group>"; };
+		33AEBE7B2A2DEED0002F7CFF /* r2_mask3.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = r2_mask3.svg; sourceTree = "<group>"; };
+		33AEBE7C2A2DEED0002F7CFF /* r2_mask4.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = r2_mask4.svg; sourceTree = "<group>"; };
+		33AEBE7D2A2DEED0002F7CFF /* r2_mask2.svg */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = r2_mask2.svg; sourceTree = "<group>"; };
+		33AEBEF72A3EE37E002F7CFF /* TestViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestViewController.swift; sourceTree = "<group>"; };
+		33AEBEF92A3F02FF002F7CFF /* MyQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyQueue.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -75,6 +137,8 @@
 		332ED10A2A25EDBA00896974 /* MaskingTestSKU */ = {
 			isa = PBXGroup;
 			children = (
+				3327B9B12AB71368001509B0 /* bg1.svg */,
+				33AEBE392A28733E002F7CFF /* UIBezierPath+Ext.swift */,
 				332ED10B2A25EDBA00896974 /* AppDelegate.swift */,
 				332ED10D2A25EDBA00896974 /* SceneDelegate.swift */,
 				332ED10F2A25EDBA00896974 /* ViewController.swift */,
@@ -82,6 +146,9 @@
 				332ED1142A25EDBC00896974 /* Assets.xcassets */,
 				332ED1162A25EDBC00896974 /* LaunchScreen.storyboard */,
 				332ED1192A25EDBC00896974 /* Info.plist */,
+				33AEBE3B2A2C675B002F7CFF /* LayoutModel.swift */,
+				33AEBEF72A3EE37E002F7CFF /* TestViewController.swift */,
+				33AEBEF92A3F02FF002F7CFF /* MyQueue.swift */,
 			);
 			path = MaskingTestSKU;
 			sourceTree = "<group>";
@@ -89,16 +156,66 @@
 		332ED1222A25EE6400896974 /* resources */ = {
 			isa = PBXGroup;
 			children = (
+				33AEBE3D2A2C6A37002F7CFF /* plists */,
+				33AEBE382A27652E002F7CFF /* mask */,
+				33AEBE372A27651C002F7CFF /* images */,
+			);
+			path = resources;
+			sourceTree = "<group>";
+		};
+		33AEBE372A27651C002F7CFF /* images */ = {
+			isa = PBXGroup;
+			children = (
 				332ED12D2A25F0D000896974 /* image3.jpg */,
+				33AEBE352A276511002F7CFF /* image2.jpg */,
+				332ED1312A25F4B200896974 /* image4.jpg */,
+				332ED12B2A25F08600896974 /* image1.jpg */,
+			);
+			path = images;
+			sourceTree = "<group>";
+		};
+		33AEBE382A27652E002F7CFF /* mask */ = {
+			isa = PBXGroup;
+			children = (
+				33AEBE502A2CB69C002F7CFF /* c1_mask1.svg */,
+				33AEBE512A2CB69C002F7CFF /* c1_mask2.svg */,
+				33AEBE732A2DE050002F7CFF /* rr1_mask1.svg */,
+				33AEBE722A2DE050002F7CFF /* rr1_mask2.svg */,
+				33AEBE712A2DE050002F7CFF /* rr1_mask3.svg */,
+				33AEBE7A2A2DEED0002F7CFF /* r2_mask1.svg */,
+				33AEBE7D2A2DEED0002F7CFF /* r2_mask2.svg */,
+				33AEBE7B2A2DEED0002F7CFF /* r2_mask3.svg */,
+				33AEBE7C2A2DEED0002F7CFF /* r2_mask4.svg */,
+				33AEBE702A2DE050002F7CFF /* rr1_mask4.svg */,
+				33AEBE6A2A2DC41B002F7CFF /* c2_mask2.svg */,
+				33AEBE692A2DC41B002F7CFF /* c2_mask3.svg */,
+				33AEBE682A2DC41B002F7CFF /* c2_mask1.svg */,
+				33AEBE632A2CCCF2002F7CFF /* s1_mask2.svg */,
+				33AEBE602A2CCCF2002F7CFF /* s1_mask3.svg */,
+				33AEBE612A2CCCF2002F7CFF /* s1_mask4.svg */,
+				33AEBE622A2CCCF2002F7CFF /* s1_mask1.svg */,
 				33AEBE2D2A2724BA002F7CFF /* nmask3.svg */,
+				33AEBE412A2C85FF002F7CFF /* r1_mask2.svg */,
+				33AEBE402A2C85FF002F7CFF /* r1_mask1.svg */,
 				33AEBE2E2A2724BA002F7CFF /* nmask2.svg */,
 				33AEBE302A2724BA002F7CFF /* nmask1.svg */,
 				33AEBE2F2A2724BA002F7CFF /* nmask4.svg */,
-				332ED1312A25F4B200896974 /* image4.jpg */,
-				332ED12B2A25F08600896974 /* image1.jpg */,
-				332ED12F2A25F0D400896974 /* image2.jpg */,
 			);
-			path = resources;
+			path = mask;
+			sourceTree = "<group>";
+		};
+		33AEBE3D2A2C6A37002F7CFF /* plists */ = {
+			isa = PBXGroup;
+			children = (
+				33AEBE3E2A2C6A90002F7CFF /* config1.plist */,
+				33AEBE442A2C8657002F7CFF /* config2.plist */,
+				33AEBE462A2C9F22002F7CFF /* config3.plist */,
+				33AEBE542A2CB6C7002F7CFF /* config4.plist */,
+				33AEBE5E2A2CC85E002F7CFF /* config5.plist */,
+				33AEBE6E2A2DC466002F7CFF /* config6.plist */,
+				33AEBE782A2DE0AF002F7CFF /* config74x.plist */,
+			);
+			path = plists;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -165,17 +282,44 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				33AEBE792A2DE0AF002F7CFF /* config74x.plist in Resources */,
+				33AEBE522A2CB69C002F7CFF /* c1_mask1.svg in Resources */,
+				33AEBE752A2DE050002F7CFF /* rr1_mask3.svg in Resources */,
+				33AEBE472A2C9F22002F7CFF /* config3.plist in Resources */,
+				33AEBE642A2CCCF2002F7CFF /* s1_mask3.svg in Resources */,
+				33AEBE742A2DE050002F7CFF /* rr1_mask4.svg in Resources */,
+				33AEBE672A2CCCF2002F7CFF /* s1_mask2.svg in Resources */,
 				332ED12E2A25F0D000896974 /* image3.jpg in Resources */,
+				33AEBE6D2A2DC41B002F7CFF /* c2_mask2.svg in Resources */,
 				332ED1182A25EDBC00896974 /* LaunchScreen.storyboard in Resources */,
 				33AEBE312A2724BA002F7CFF /* nmask3.svg in Resources */,
 				33AEBE332A2724BA002F7CFF /* nmask4.svg in Resources */,
-				332ED1302A25F0D400896974 /* image2.jpg in Resources */,
+				33AEBE362A276511002F7CFF /* image2.jpg in Resources */,
+				33AEBE6C2A2DC41B002F7CFF /* c2_mask3.svg in Resources */,
+				33AEBE762A2DE050002F7CFF /* rr1_mask2.svg in Resources */,
 				332ED12C2A25F08600896974 /* image1.jpg in Resources */,
+				33AEBE532A2CB69C002F7CFF /* c1_mask2.svg in Resources */,
+				33AEBE6B2A2DC41B002F7CFF /* c2_mask1.svg in Resources */,
 				33AEBE322A2724BA002F7CFF /* nmask2.svg in Resources */,
+				33AEBE452A2C8657002F7CFF /* config2.plist in Resources */,
+				33AEBE7E2A2DEED0002F7CFF /* r2_mask1.svg in Resources */,
+				33AEBE422A2C85FF002F7CFF /* r1_mask1.svg in Resources */,
+				33AEBE772A2DE050002F7CFF /* rr1_mask1.svg in Resources */,
 				332ED1152A25EDBC00896974 /* Assets.xcassets in Resources */,
+				33AEBE6F2A2DC466002F7CFF /* config6.plist in Resources */,
+				33AEBE662A2CCCF2002F7CFF /* s1_mask1.svg in Resources */,
 				33AEBE342A2724BA002F7CFF /* nmask1.svg in Resources */,
+				3327B9B22AB71368001509B0 /* bg1.svg in Resources */,
+				33AEBE5F2A2CC85E002F7CFF /* config5.plist in Resources */,
 				332ED1322A25F4B200896974 /* image4.jpg in Resources */,
+				33AEBE3F2A2C6A90002F7CFF /* config1.plist in Resources */,
+				33AEBE652A2CCCF2002F7CFF /* s1_mask4.svg in Resources */,
+				33AEBE552A2CB6C7002F7CFF /* config4.plist in Resources */,
+				33AEBE7F2A2DEED0002F7CFF /* r2_mask3.svg in Resources */,
 				332ED1132A25EDBA00896974 /* Main.storyboard in Resources */,
+				33AEBE812A2DEED0002F7CFF /* r2_mask2.svg in Resources */,
+				33AEBE432A2C8600002F7CFF /* r1_mask2.svg in Resources */,
+				33AEBE802A2DEED0002F7CFF /* r2_mask4.svg in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -187,7 +331,11 @@
 			buildActionMask = 2147483647;
 			files = (
 				332ED1102A25EDBA00896974 /* ViewController.swift in Sources */,
+				33AEBE3A2A28733E002F7CFF /* UIBezierPath+Ext.swift in Sources */,
 				332ED10C2A25EDBA00896974 /* AppDelegate.swift in Sources */,
+				33AEBE3C2A2C675B002F7CFF /* LayoutModel.swift in Sources */,
+				33AEBEF82A3EE37E002F7CFF /* TestViewController.swift in Sources */,
+				33AEBEFA2A3F02FF002F7CFF /* MyQueue.swift in Sources */,
 				332ED10E2A25EDBA00896974 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -343,7 +491,7 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -372,7 +520,7 @@
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

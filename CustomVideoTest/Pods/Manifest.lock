@@ -1,0 +1,28 @@
+PODS:
+  - BCFilterLibrary (0.31.0):
+    - BCFilterLibrary/BCMetal (= 0.31.0)
+  - BCFilterLibrary/BCMetal (0.31.0):
+    - MetalPetal (~> 1.18)
+  - MetalPetal (1.25.2):
+    - MetalPetal/Core (= 1.25.2)
+  - MetalPetal/Core (1.25.2)
+  - MetalPetal/Swift (1.25.2):
+    - MetalPetal/Core
+
+DEPENDENCIES:
+  - BCFilterLibrary
+  - MetalPetal/Swift
+
+SPEC REPOS:
+  https://github.com/MuhammedNyeemHassan/BCPod-Specs.git:
+    - BCFilterLibrary
+  trunk:
+    - MetalPetal
+
+SPEC CHECKSUMS:
+  BCFilterLibrary: f3f4c5f52c17194ea007a7d8e7c5fc898313ed09
+  MetalPetal: 001513fa0b0f6d4f147aa2651d40c594f2eacb01
+
+PODFILE CHECKSUM: 38652c30cce8cb791af49b24b191f46eb91545f8
+
+COCOAPODS: 1.11.3

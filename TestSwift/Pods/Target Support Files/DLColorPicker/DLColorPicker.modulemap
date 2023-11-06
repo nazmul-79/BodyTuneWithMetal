@@ -1,0 +1,6 @@
+framework module DLColorPicker {
+  umbrella header "DLColorPicker-umbrella.h"
+
+  export *
+  module * { export * }
+}

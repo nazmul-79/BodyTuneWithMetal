@@ -1,0 +1,6 @@
+framework module BCFilterLibrary {
+  umbrella header "BCFilterLibrary-umbrella.h"
+
+  export *
+  module * { export * }
+}

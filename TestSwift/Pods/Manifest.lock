@@ -1,0 +1,16 @@
+PODS:
+  - DLColorPicker (1.0.0)
+
+DEPENDENCIES:
+  - DLColorPicker (~> 1.0)
+
+SPEC REPOS:
+  trunk:
+    - DLColorPicker
+
+SPEC CHECKSUMS:
+  DLColorPicker: ae8577a8718b444d14162510e416bd8459d11a7c
+
+PODFILE CHECKSUM: 01dbe4fbe49c50ec79fe1f24079a93f6885b55d2
+
+COCOAPODS: 1.11.3

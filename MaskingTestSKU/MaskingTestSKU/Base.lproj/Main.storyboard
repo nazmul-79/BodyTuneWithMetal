@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="Sh0-Jg-q3w">
     <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
+        <deployment identifier="iOS"/>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="System colors in document resources" minToolsVersion="11.0"/>
@@ -18,7 +19,7 @@
                         <subviews>
                             <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="5xe-eT-Ec6">
                                 <rect key="frame" x="0.0" y="229.66666666666663" width="393" height="393"/>
-                                <color key="backgroundColor" systemColor="systemOrangeColor"/>
+                                <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <constraints>
                                     <constraint firstAttribute="width" secondItem="5xe-eT-Ec6" secondAttribute="height" multiplier="1:1" id="7sY-fZ-KVL"/>
                                 </constraints>
@@ -30,24 +31,44 @@
                                 </connections>
                             </slider>
                             <slider opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" minValue="0.0" maxValue="3" translatesAutoresizingMaskIntoConstraints="NO" id="fy6-1p-Zt2" userLabel="borderSlider">
-                                <rect key="frame" x="41" y="732.66666666666663" width="311" height="31"/>
+                                <rect key="frame" x="41" y="722.66666666666663" width="311" height="31"/>
                                 <connections>
                                     <action selector="borderSliderChanged:" destination="BYZ-38-t0r" eventType="valueChanged" id="tI9-GG-FVs"/>
                                 </connections>
                             </slider>
+                            <slider opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" value="15" minValue="15" maxValue="30" translatesAutoresizingMaskIntoConstraints="NO" id="CCh-Ay-ZPc" userLabel="cornerSlider">
+                                <rect key="frame" x="41" y="772.66666666666663" width="311" height="31"/>
+                                <connections>
+                                    <action selector="cornerSliderChanged:" destination="BYZ-38-t0r" eventType="valueChanged" id="Lb7-NS-GZR"/>
+                                </connections>
+                            </slider>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="fx7-nb-vIy">
+                                <rect key="frame" x="160.66666666666666" y="109" width="72" height="35"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="config"/>
+                                <connections>
+                                    <action selector="configButtonPressed:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Vkp-5n-LIC"/>
+                                </connections>
+                            </button>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                         <constraints>
-                            <constraint firstItem="fy6-1p-Zt2" firstAttribute="top" secondItem="VNS-2l-WmE" secondAttribute="bottom" constant="30" id="1wS-ZM-lO4"/>
+                            <constraint firstItem="fy6-1p-Zt2" firstAttribute="top" secondItem="VNS-2l-WmE" secondAttribute="bottom" constant="20" id="1wS-ZM-lO4"/>
                             <constraint firstItem="fy6-1p-Zt2" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="94o-pu-Sen"/>
+                            <constraint firstItem="fx7-nb-vIy" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="F43-di-fhD"/>
                             <constraint firstItem="fy6-1p-Zt2" firstAttribute="height" secondItem="VNS-2l-WmE" secondAttribute="height" id="FdJ-Rs-QEl"/>
                             <constraint firstItem="5xe-eT-Ec6" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="HPd-dM-Ct4"/>
                             <constraint firstItem="VNS-2l-WmE" firstAttribute="top" secondItem="5xe-eT-Ec6" secondAttribute="bottom" constant="50" id="Lkr-fA-O3J"/>
                             <constraint firstItem="VNS-2l-WmE" firstAttribute="width" secondItem="5xe-eT-Ec6" secondAttribute="width" multiplier="0.78117" id="OWq-HW-A7k"/>
                             <constraint firstItem="VNS-2l-WmE" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="OmF-gX-pzP"/>
+                            <constraint firstItem="fx7-nb-vIy" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="50" id="TZp-EC-Yae"/>
+                            <constraint firstItem="CCh-Ay-ZPc" firstAttribute="height" secondItem="VNS-2l-WmE" secondAttribute="height" id="WgT-tb-P0i"/>
                             <constraint firstItem="5xe-eT-Ec6" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" id="mrm-ct-K4S"/>
+                            <constraint firstItem="CCh-Ay-ZPc" firstAttribute="top" secondItem="fy6-1p-Zt2" secondAttribute="bottom" constant="20" id="mx6-7j-7Kt"/>
                             <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="5xe-eT-Ec6" secondAttribute="trailing" id="p7d-R2-fgL"/>
+                            <constraint firstItem="CCh-Ay-ZPc" firstAttribute="centerX" secondItem="VNS-2l-WmE" secondAttribute="centerX" id="psW-nm-Cfb"/>
+                            <constraint firstItem="CCh-Ay-ZPc" firstAttribute="width" secondItem="VNS-2l-WmE" secondAttribute="width" id="vat-Gp-iBT"/>
                             <constraint firstItem="fy6-1p-Zt2" firstAttribute="width" secondItem="VNS-2l-WmE" secondAttribute="width" id="vhY-PZ-6FQ"/>
                         </constraints>
                     </view>
@@ -58,6 +79,39 @@
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
             <point key="canvasLocation" x="-51.145038167938928" y="3.5211267605633805"/>
+        </scene>
+        <!--Test View Controller-->
+        <scene sceneID="DC7-9o-4h8">
+            <objects>
+                <viewController id="Sh0-Jg-q3w" customClass="TestViewController" customModule="MaskingTestSKU" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="faz-sl-5xU">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="OnN-ZE-ger" userLabel="contentView">
+                                <rect key="frame" x="0.0" y="229.66666666666663" width="393" height="393"/>
+                                <color key="backgroundColor" systemColor="systemOrangeColor"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" secondItem="OnN-ZE-ger" secondAttribute="height" multiplier="1:1" id="JkZ-vI-nYs"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="ix2-EN-jIc"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="OnN-ZE-ger" firstAttribute="centerX" secondItem="faz-sl-5xU" secondAttribute="centerX" id="8mk-om-qjI"/>
+                            <constraint firstItem="OnN-ZE-ger" firstAttribute="trailing" secondItem="ix2-EN-jIc" secondAttribute="trailing" id="B6l-B9-DYg"/>
+                            <constraint firstItem="OnN-ZE-ger" firstAttribute="leading" secondItem="ix2-EN-jIc" secondAttribute="leading" id="Zw3-AJ-drf"/>
+                            <constraint firstItem="OnN-ZE-ger" firstAttribute="centerY" secondItem="faz-sl-5xU" secondAttribute="centerY" id="in2-d6-OBI"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="containerView" destination="OnN-ZE-ger" id="1ad-2k-j8o"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="UQI-TF-SyV" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1623.6641221374045" y="3.5211267605633805"/>
         </scene>
     </scenes>
     <resources>

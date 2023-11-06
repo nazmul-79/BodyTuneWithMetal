@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>maskSize</key>
+    <string>{400.0, 400.0}</string>
+    <key>cellConfigs</key>
+    <array>
+        <dict>
+            <key>maskName</key>
+            <string>r2_mask1</string>
+            <key>relativeCellSize</key>
+            <string>{0.5, 0.5}</string>
+            <key>transformFactor</key>
+            <string>{1, 1}</string>
+            <key>relativeMaskPosition</key>
+            <string>{0, 0}</string>
+            <key>relativeCellPosition</key>
+            <string>{0, 0}</string>
+        </dict>
+        <dict>
+            <key>maskName</key>
+            <string>r2_mask2</string>
+            <key>relativeCellSize</key>
+            <string>{0.5, 0.5}</string>
+            <key>transformFactor</key>
+            <string>{1, 1}</string>
+            <key>relativeMaskPosition</key>
+            <string>{1, 0}</string>
+            <key>relativeCellPosition</key>
+            <string>{1, 0}</string>
+        </dict>
+        <dict>
+            <key>maskName</key>
+            <string>r2_mask3</string>
+            <key>relativeCellSize</key>
+            <string>{0.5, 0.5}</string>
+            <key>transformFactor</key>
+            <string>{1, 1}</string>
+            <key>relativeMaskPosition</key>
+            <string>{0, 1}</string>
+            <key>relativeCellPosition</key>
+            <string>{0, 1}</string>
+        </dict>
+        <dict>
+            <key>maskName</key>
+            <string>r2_mask4</string>
+            <key>relativeCellSize</key>
+            <string>{0.5, 0.5}</string>
+            <key>transformFactor</key>
+            <string>{1, 1}</string>
+            <key>relativeMaskPosition</key>
+            <string>{1, 1}</string>
+            <key>relativeCellPosition</key>
+            <string>{1, 1}</string>
+        </dict>
+    </array>
+</dict>
+</plist>

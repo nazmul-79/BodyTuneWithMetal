@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <array>
+        <dict>
+            <key>category</key>
+            <string>Apple</string>
+            <key>items</key>
+            <array>
+                <string>#000000</string>
+                <string>#FFFFFF</string>
+                <string>#FF453A</string>
+                <string>#FF375F</string>
+                <string>#30D158</string>
+                <string>#0A84FF</string>
+                <string>#00FFFF</string>
+                <string>#64D2FF</string>
+                <string>#40C8E0</string>
+                <string>#63E6E2</string>
+                <string>#5E5CE6</string>
+                <string>#7F007F</string>
+                <string>#BF5AF2</string>
+                <string>#FF9F0A</string>
+                <string>#996633</string>
+                <string>#FFD60A</string>
+            </array>
+        </dict>
+        <dict>
+            <key>category</key>
+            <string>Basic</string>
+            <key>items</key>
+            <array>
+                <!--            gray scale-->
+                <string>#2E2E2E</string>
+                <string>#424242</string>
+                <string>#575757</string>
+                <string>#999999</string>
+                <string>#BDBDBD</string>
+                <string>#D6D6D6</string>
+                
+                <!-- Shades for color #ff4217 -->
+                <string>#ff4217</string>
+                <string>#ff6b36</string>
+                <string>#ff9460</string>
+                <string>#ffbe8b</string>
+                <string>#ffd5b0</string>
+                <string>#ffebd5</string>
+                
+                <!-- Shades for color #ba2c5e -->
+                <string>#ba2c5e</string>
+                <string>#c5567a</string>
+                <string>#d17f96</string>
+                <string>#dda9b2</string>
+                <string>#e7c4cc</string>
+                <string>#f0dee6</string>
+                
+                <!-- Shades for color #ff6a00 -->
+                <string>#ff6a00</string>
+                <string>#ff8d2b</string>
+                <string>#ffaf56</string>
+                <string>#ffd27f</string>
+                <string>#ffe99e</string>
+                <string>#fff6bf</string>
+                
+                <!-- Shades for color #75bc3f -->
+                <string>#75bc3f</string>
+                <string>#7fcc65</string>
+                <string>#8ede8b</string>
+                <string>#9efdb0</string>
+                <string>#afffc8</string>
+                <string>#c1ffdf</string>
+                
+                <!-- Shades for color #daec37 -->
+                <string>#daec37</string>
+                <string>#dbee5b</string>
+                <string>#e0f17f</string>
+                <string>#e5f3a3</string>
+                <string>#eaf5c4</string>
+                <string>#f0f8e6</string>
+                
+                <!-- Shades for color #982abb -->
+                <string>#982abb</string>
+                <string>#9e3fcf</string>
+                <string>#a444e3</string>
+                <string>#aa4ff6</string>
+                <string>#b154f7</string>
+                <string>#b85ff9</string>
+                
+                <!-- Shades for color #0061fe -->
+                <string>#0061fe</string>
+                <string>#3473ff</string>
+                <string>#6786ff</string>
+                <string>#9a99ff</string>
+                <string>#bbb4ff</string>
+                <string>#d9d4ff</string>
+                
+                <!-- Shades for color #4f21b3 -->
+                <string>#4f21b3</string>
+                <string>#5b3bc7</string>
+                <string>#6744db</string>
+                <string>#745ef0</string>
+                <string>#8676fc</string>
+                <string>#979eff</string>
+                
+                <!-- Shades for color #019fd8 -->
+                <string>#019fd8</string>
+                <string>#33a3dc</string>
+                <string>#66a7e0</string>
+                <string>#99ace4</string>
+                <string>#b7b9ee</string>
+                <string>#cfd5f8</string>
+            </array>
+        </dict>
+        <dict>
+            <key>category</key>
+            <string>Nordic</string>
+            <key>items</key>
+            <array>
+                <string>#2E3440</string>
+                <string>#3B4252</string>
+                <string>#434C5E</string>
+                <string>#4C566A</string>
+                <string>#D8DEE9</string>
+                <string>#E5E9F0</string>
+                <string>#ECEFF4</string>
+                <string>#8FBCBB</string>
+                <string>#88C0D0
+                    #88C0D0
+                </string>
+                <string>#81A1C1
+                </string>
+                <string>#5E81AC</string>
+                <string>#BF616A</string>
+                <string>#D08770
+                </string>
+                <string>#EBCB8B
+                </string>
+                <string>#E9C46A</string>
+                <string>#A3BE8C
+                </string>
+                <string>#B48EAD</string>
+            </array>
+        </dict>
+        <dict>
+            <key>category</key>
+            <string>Earth</string>
+            <key>items</key>
+            <array>
+                <string>#D4AF37</string>
+                <string>#E2725B</string>
+                <string>#CC7722</string>
+                <string>#C85A7F</string>
+                <string>#7B5745</string>
+                <string>#8A9A5B</string>
+                <string>#6B8E23</string>
+                <string>#483C32</string>
+                <string>#C9A27E</string>
+                <string>#6A7976</string>
+                <string>#BAA37B</string>
+                <string>#FFDAB9</string>
+            </array>
+        </dict>
+        <dict>
+            <key>category</key>
+            <string>Pastel</string>
+            <key>items</key>
+            <array>
+                <string>#F3C3C0</string>
+                <string>#B8E1C9</string>
+                <string>#E5C8E7</string>
+                <string>#A2B8D3</string>
+                <string>#FFFACD</string>
+                <string>#89CFF0</string>
+                <string>#FFB07C</string>
+                <string>#C8A2C8</string>
+                <string>#FFFF99</string>
+                <string>#87CEEB</string>
+                <string>#98FB98</string>
+                <string>#DA70D6</string>
+            </array>
+        </dict>
+        <dict>
+            <key>category</key>
+            <string>Dark</string>
+            <key>items</key>
+            <array>
+                <string>#191970</string>
+                <string>#36454F</string>
+                <string>#452A6B</string>
+                <string>#003366</string>
+                <string>#25274D</string>
+                <string>#6E7E91</string>
+                <string>#2B3A42</string>
+                <string>#0A0A0A</string>
+                <string>#2C3E50</string>
+                <string>#1C2833</string>
+                <string>#228B22</string>
+                <string>#262626</string>
+            </array>
+        </dict>
+        <dict>
+            <key>category</key>
+            <string>Monochrome</string>
+            <key>items</key>
+            <array>
+                <string>#708090</string>
+                <string>#95A5A6</string>
+                <string>#C0C0C0</string>
+                <string>#C9C0BB</string>
+                <string>#4682B4</string>
+                <string>#3AA0A9</string>
+                <string>#6699CC</string>
+                <string>#B2BEB5</string>
+                <string>#ECF0F1</string>
+                <string>#A3C3D9</string>
+                <string>#B0C4DE</string>
+                <string>#E5E4E2</string>
+            </array>
+        </dict>
+    </array>
+</plist>

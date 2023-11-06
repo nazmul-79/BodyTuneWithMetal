@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+    <dict>
+        <key>Apple</key>
+        <array>
+            <string>#000000</string>
+            <string>#FFFFFF</string>
+            <string>#333333</string>
+            <string>#8E8E93</string>
+            <string>#E5E5EA</string>
+            <string>#FF3B30</string>
+            <string>#FF9500</string>
+            <string>#FFCC00</string>
+            <string>#4CD964</string>
+            <string>#5AC8FA</string>
+            <string>#007AFF</string>
+            <string>#34AADC</string>
+            <string>#5856D6</string>
+            <string>#AF52DE</string>
+            <string>#FF2D55</string>
+        </array>
+        <key>Basic</key>
+        <array>
+            <!-- black -->
+            <string>#2E2E2E</string>
+            <string>#575757</string>
+            <string>#999999</string>
+            <string>#BDBDBD</string>
+            <string>#D6D6D6</string>
+            <!-- red -->
+            <string>#FF6B6B</string>
+            <string>#FF4D4D</string>
+            <string>#FF2F2F</string>
+            <string>#FF1111</string>
+            <string>#CC0000</string>
+            
+            <!-- Green -->
+            <string>#82C885</string>
+            <string>#5EBE6F</string>
+            <string>#3AB853</string>
+            <string>#17B238</string>
+            <string>#009900</string>
+            
+            <!-- Blue -->
+            <string>#6CA6CD</string>
+            <string>#4C8FAD</string>
+            <string>#29718A</string>
+            <string>#005666</string>
+            <string>#00334D</string>
+            
+            <!-- Turquoise -->
+            <string>#00CED1</string>
+            <string>#00B2B2</string>
+            <string>#009595</string>
+            <string>#007777</string>
+            <string>#005959</string>
+            
+            <!-- Muted Lavender -->
+            <string>#B19CD9</string>
+            <string>#9E85C0</string>
+            <string>#8C6DA7</string>
+            <string>#7A5690</string>
+            <string>#69407A</string>
+            
+            <!-- Soft Peach -->
+            <string>#FFDAB9</string>
+            <string>#FFC6A0</string>
+            <string>#FFB187</string>
+            <string>#FF9E6E</string>
+            <string>#FF8C55</string>
+            
+            <!-- Sage Green -->
+            <string>#9ACD32</string>
+            <string>#89B52E</string>
+            <string>#789D2A</string>
+            <string>#678625</string>
+            <string>#567F21</string>
+            
+            <!-- Orchid -->
+            <string>#DA70D6</string>
+            <string>#C55CB2</string>
+            <string>#B1478F</string>
+            <string>#9E3370</string>
+            <string>#8B1E51</string>
+            
+            <!-- Soft Cyan -->
+            <string>#40E0D0</string>
+            <string>#34C3B4</string>
+            <string>#28A697</string>
+            <string>#1C897A</string>
+            <string>#106D5D</string>
+            
+            <!-- Muted Coral -->
+            <string>#FF6B6B</string>
+            <string>#FF5555</string>
+            <string>#FF4040</string>
+            <string>#FF2A2A</string>
+            <string>#FF1414</string>
+            
+            <!-- Mint Green -->
+            <string>#98FB98</string>
+            <string>#86E686</string>
+            <string>#74D374</string>
+            <string>#62BF62</string>
+            <string>#50AB50</string>
+            
+            <!-- Soft Lilac -->
+            <string>#CDB4DB</string>
+            <string>#B8A1C7</string>
+            <string>#A28EAF</string>
+            <string>#8D7B9B</string>
+            <string>#786887</string>
+        </array>
+        <key>Nordic</key>
+        <array>
+            <string>#F4F1DE</string> <!-- Light Cream -->
+            <string>#CADCEF</string> <!-- Light Blue Gray -->
+            <string>#9AA4C4</string> <!-- Light Lavender Gray -->
+            <string>#5E60CE</string> <!-- Lavender Blue -->
+            <string>#3D405B</string> <!-- Dark Blue Gray -->
+            <string>#FFBA08</string> <!-- Yellow -->
+            <string>#FAA307</string> <!-- Bright Yellow -->
+            <string>#F48C06</string> <!-- Pumpkin -->
+            <string>#E85D04</string> <!-- Earthy Orange -->
+            <string>#DC2F02</string> <!-- Red Orange -->
+            <string>#D00000</string> <!-- Bright Red -->
+            <string>#6A0572</string> <!-- Dark Purple -->
+            <string>#E76F51</string> <!-- Salmon -->
+            <string>#F4A261</string> <!-- Orange -->
+            <string>#E9C46A</string> <!-- Sand -->
+            <string>#2A9D8F</string> <!-- Teal -->
+            <string>#264653</string> <!-- Dark Teal -->
+        </array>
+        <key>Earth Tones</key>
+        <array>
+            <string>#D4AF37</string> <!-- Warm Beige -->
+            <string>#E2725B</string> <!-- Terracotta -->
+            <string>#CC7722</string> <!-- Ochre -->
+            <string>#C85A7F</string> <!-- Dusty Rose -->
+            <string>#7B5745</string> <!-- Cocoa Brown -->
+            <string>#8A9A5B</string> <!-- Sage Green -->
+            <string>#6B8E23</string> <!-- Olive -->
+            <string>#483C32</string> <!-- Taupe -->
+            <string>#C9A27E</string> <!-- Sandstone -->
+            <string>#6A7976</string> <!-- Stone Gray -->
+            <string>#BAA37B</string> <!-- Desert Tan -->
+            <string>#FFDAB9</string> <!-- Pale Peach -->
+        </array>
+        <key>Pastel</key>
+        <array>
+            <string>#F3C3C0</string> <!-- Blush Pink -->
+            <string>#B8E1C9</string> <!-- Mint Green -->
+            <string>#E5C8E7</string> <!-- Lavender -->
+            <string>#A2B8D3</string> <!-- Cornflower Blue -->
+            <string>#FFFACD</string> <!-- Lemon Chiffon -->
+            <string>#89CFF0</string> <!-- Baby Blue -->
+            <string>#FFB07C</string> <!-- Peachy Keen -->
+            <string>#C8A2C8</string> <!-- Lilac -->
+            <string>#FFFF99</string> <!-- Pale Yellow -->
+            <string>#87CEEB</string> <!-- Sky Blue -->
+            <string>#98FB98</string> <!-- Pale Mint -->
+            <string>#DA70D6</string> <!-- Orchid Pink -->
+        </array>
+        <key>Dark Mode</key>
+        <array>
+            <string>#191970</string> <!-- Midnight Blue -->
+            <string>#36454F</string> <!-- Charcoal -->
+            <string>#452A6B</string> <!-- Deep Purple -->
+            <string>#003366</string> <!-- Electric Blue -->
+            <string>#25274D</string> <!-- Night Sky -->
+            <string>#6E7E91</string> <!-- Steel Gray -->
+            <string>#2B3A42</string> <!-- Stormy Sea -->
+            <string>#0A0A0A</string> <!-- Black Onyx -->
+            <string>#2C3E50</string> <!-- Space Gray -->
+            <string>#1C2833</string> <!-- Obsidian -->
+            <string>#228B22</string> <!-- Dark Forest -->
+            <string>#262626</string> <!-- Ash Black -->
+        </array>
+        <key>Monochrome</key>
+        <array>
+            <string>#708090</string> <!-- Slate Gray -->
+            <string>#95A5A6</string> <!-- Cool Gray -->
+            <string>#C0C0C0</string> <!-- Silver -->
+            <string>#C9C0BB</string> <!-- Pale Silver -->
+            <string>#4682B4</string> <!-- Steel Blue -->
+            <string>#3AA0A9</string> <!-- Moonstone -->
+            <string>#6699CC</string> <!-- Blue-Gray -->
+            <string>#B2BEB5</string> <!-- Ash Gray -->
+            <string>#ECF0F1</string> <!-- Porcelain -->
+            <string>#A3C3D9</string> <!-- Frost Gray -->
+            <string>#B0C4DE</string> <!-- Light Steel -->
+            <string>#E5E4E2</string> <!-- Platinum -->
+        </array>
+    </dict>
+</plist>

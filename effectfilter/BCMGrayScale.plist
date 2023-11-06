@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>FilterName</key>
+	<string>BCMGrayScaleFilter</string>
+	<key>ahsdhf</key>
+	<dict>
+		<key>FilterParameters</key>
+		<dict>
+			<key>inputGrayTransform</key>
+			<array>
+				<real>0.2126</real>
+				<real>0.7151999999999999</real>
+				<real>0.0722</real>
+			</array>
+		</dict>
+		<key>FilterName</key>
+		<string>BCMGrayScaleFilter</string>
+	</dict>
+	<key>FilterParameters</key>
+	<dict>
+		<key>inputGrayTransform</key>
+		<array>
+			<real>0.2126</real>
+			<real>0.7151999999999999</real>
+			<real>0.0722</real>
+		</array>
+	</dict>
+</dict>
+</plist>
